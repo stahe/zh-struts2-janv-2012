@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://stahe.github.io/zh-struts2-janv-2012/nianiustruts-2--tiles--spring--hibernate--mysql.html">
       
       
-        <link rel="prev" href="hii-15---struts-2--spring-iheng.html">
+        <link rel="prev" href="hii-15---struts-2-u-spring-eiheng.html">
       
       
-        <link rel="next" href="nianiu---i1an.html">
+        <link rel="next" href="nianiu---anen-1.html">
       
       
         
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -735,14 +737,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -858,7 +860,7 @@
   <a href="#184" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18.4. 基于...的方法来计算保育员的薪资
+        18.4. 保育员工资的计算方式
       
     </span>
   </a>
@@ -866,10 +868,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#185" class="md-nav__link">
+  <a href="#185-metier" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18.5. [业务]层接口
+        18.5. [métier] 层的接口
       
     </span>
   </a>
@@ -880,7 +882,7 @@
   <a href="#186-spring" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18.6. Spring 配置文件
+        18.6. Spring配置文件
       
     </span>
   </a>
@@ -902,14 +904,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -993,86 +995,87 @@
 
 
 
-<p><a id="refheading91770522158564"></a></p>
+<p><span id="refheading91770522158564" name="refheading91770522158564" class="odt-bookmark-anchor"></span></p>
 <h1 id="18-struts-2-tiles-spring-hibernate-mysql">18. <span style="color: #365f91">案例研究：Struts 2 / Tiles / Spring / Hibernate / MySQL</span></h1>
-<p>我们将通过一个案例研究来结束对 Struts 的介绍。为了更贴近实际，我们将探讨的示例将比之前介绍的那些复杂得多。对于初学者来说，在着手这个案例研究之前，最好先通过个人项目巩固对 Struts 2 基础知识的理解。</p>
+<p>我们将通过一个案例研究来结束对 Struts 的学习。为了更贴近实际，本案例将比之前研究的案例复杂得多。对于初学者来说，在着手本案例研究之前，最好先通过个人项目深入掌握 Struts 2 的基础知识。</p>
 <p>该应用程序将采用分层架构：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004E40000010E4B3B4132.png" width="626" height="135" style="display:inline-block; margin:4px;width:16.563cm;height:3.572cm;" class="odt-zoomable" data-zoom-src="images/10000000000004E40000010E4B3B4132.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004E40000010E4B3B4132.png" width="626" height="135" style="display:inline-block; margin:4px;width:16.563cm;height:3.572cm;" class="odt-zoomable" data-zoom-src="images/10000000000004E40000010E4B3B4132.png" /></td></tr></table>
 
-<p>[业务]、[DAO] 和 [JPA/Hibernate] 层将以 JAR 归档的形式提供给我们，我们将详细介绍其功能。Spring 将负责这些层的集成。而 [Web] 层将使用 Struts 2 进行实现。</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000466000001B4AE6F0937.png" width="563" height="218" style="display:inline-block; margin:4px;width:14.896cm;height:5.768cm;" class="odt-zoomable" data-zoom-src="images/1000000000000466000001B4AE6F0937.png" /></td></tr></table>
+<p>[metier]、[dao]、[jpa/hibernate]这三个层将以JAR压缩包的形式提供，我们将详细介绍其功能。 各层的集成将由 Spring 负责。[web] 层将由 Struts 2 实现。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000466000001B4AE6F0937.png" width="563" height="218" style="display:inline-block; margin:4px;width:14.896cm;height:5.768cm;" class="odt-zoomable" data-zoom-src="images/1000000000000466000001B4AE6F0937.png" /></td></tr></table>
 
-<p><a id="refheading91772522158564"></a></p>
+<p><span id="refheading91772522158564" name="refheading91772522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="181">18.1. <span style="color: #4f81bd">问题</span></h2>
-<p>我们计划开发一个网络应用程序，用于为受雇于某市“幼儿中心”的保育员生成工资单。</p>
-<p><img src="images/100000000000031A00000345E4F75BE3.png" width="556" height="586" style="width:14.711cm;height:15.508cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000031A00000345E4F75BE3.png" /></p>
-<p>本案例研究详见以下文档：</p>
-<p><strong>《Java EE 5 入门》</strong>一书，可访问网址 [http://tahe.developpez.com/java/javaee]</p>
-<p>在本文档中，该案例研究采用以下多层架构实现：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004FB00000109CB2D2940.png" width="638" height="133" style="display:inline-block; margin:4px;width:16.868cm;height:3.507cm;" class="odt-zoomable" data-zoom-src="images/10000000000004FB00000109CB2D2940.png" /></td></tr></table>
+<p>我们计划开发一个Web应用程序，用于为某市镇“幼儿之家”雇佣的保育员制作工资单。</p>
+<p><img src="images/100000000000031A00000345E4F75BE3.png" width="556" height="586" style="width:14.711cm;height:15.499cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000031A00000345E4F75BE3.png" /></p>
+<p>本案例研究详见文档：</p>
+<p><strong>《Java入门》EE</strong> 5，可通过以下网址获取：[http://tahe.developpez.com/java/javaee]</p>
+<p>在该文档中，该案例采用以下多层架构进行实现：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004FB00000109CB2D2940.png" width="638" height="133" style="display:inline-block; margin:4px;width:16.868cm;height:3.507cm;" class="odt-zoomable" data-zoom-src="images/10000000000004FB00000109CB2D2940.png" /></td></tr></table>
 
-<p>[Web] 层采用 JSF（Java Server Faces）框架实现。我们将采用相同的架构，使用 Struts 2 实现 [Web] 层。为了展示分层架构的优势，我们将使用 JSF 版本中包含 [业务、DAO、JPA] 层的 JAR 归档文件，并将其连接到 [Web / Struts 2] 层：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004D50000011A2CDC3808.png" width="619" height="141" style="display:inline-block; margin:4px;width:16.365cm;height:3.731cm;" class="odt-zoomable" data-zoom-src="images/10000000000004D50000011A2CDC3808.png" /></td></tr></table>
+<p>[web] 层是利用 JSF 框架（Java Server Faces）实现的。我们将采用相同的架构，使用 Struts 2 来实现 [web] 层。 为了展示分层架构的优势，我们将使用 JSF 版本的 [metier, dao, jpa] 层 jar 包，并将其连接到 [web / struts2] 层：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004D50000011A2CDC3808.png" width="619" height="141" style="display:inline-block; margin:4px;width:16.365cm;height:3.731cm;" class="odt-zoomable" data-zoom-src="images/10000000000004D50000011A2CDC3808.png" /></td></tr></table>
 
-<p>我们将介绍[业务、DAO、JPA]层的以下组件：</p>
+<p>我们将介绍[metier, dao, jpa]层的以下内容：</p>
 <ul>
-  <li>[Web]层与[业务]层进行交互。我们将展示这一交互接口。
+  <li>[web] 层面向 [métier] 层的接口。我们将介绍该接口。
   </li>
-  <li>[JPA]层用于访问数据库。我们将对此进行介绍。
+  <li>[jpa] 层访问数据库。我们将对此进行介绍。
   </li>
-  <li>[JPA] 层将数据库表中的行转换为 JPA 实体，这些实体被应用程序的所有层所使用。我们将介绍它们。
+  <li>[jpa] 层将数据库表中的行转换为 JPA 实体，这些实体由应用程序的所有层进行操作。我们将介绍它们。
   </li>
-  <li>[业务、DAO、JPA] 层由 Spring 进行实例化。我们将展示执行此实例化和集成配置的配置文件。
+  <li>[metier, dao, jpa] 层由 Spring 进行实例化。我们将介绍实现该实例化和集成的配置文件。
   </li>
 </ul>
-<p><a id="refheading87351112820228"></a></p>
+
+<p><span id="refheading87351112820228" name="refheading87351112820228" class="odt-bookmark-anchor"></span></p>
 <h2 id="182">18.2. <span style="color: #4f81bd">数据库</span></h2>
-<p>我们将使用以下 MySQL 数据库 [dbpam_hibernate]：</p>
-<p><img src="images/10000000000001130000016A3B1E492F.png" width="138" height="181" style="width:3.639cm;height:4.791cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001130000016A3B1E492F.png" /></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p>我们将使用以下数据库：</p>
+<p><img src="images/10000000000001130000016A3B1E492F.png" width="138" height="181" style="width:3.639cm;height:4.789cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001130000016A3B1E492F.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
 <ul>
   <li>在 [1] 中，该数据库包含三个表：
   </li>
-  <li>[employees]：记录日托中心员工的表
+  <li>[employes]：记录托儿所员工的表
   </li>
-  <li>[contributions]：用于存储社会保险缴费率的表
+  <li>[cotisations]：记录社会保险缴费率的表
   </li>
-  <li>[indemnites]：用于存储计算员工薪酬所需信息的表
+  <li>[indemnites]：用于记录计算员工工资所需信息的表
   </li>
 </ul>
 
-<p><strong>[employees] 表</strong></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004C20000015AB83A53B5.png" width="609" height="173" style="display:inline-block; margin:4px;width:16.113cm;height:4.577cm;" class="odt-zoomable" data-zoom-src="images/10000000000004C20000015AB83A53B5.png" /></td></tr></table>
+<p><strong>表 [employes]</strong></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004C20000015AB83A53B5.png" width="609" height="173" style="display:inline-block; margin:4px;width:16.113cm;height:4.577cm;" class="odt-zoomable" data-zoom-src="images/10000000000004C20000015AB83A53B5.png" /></td></tr></table>
 
 <ul>
-  <li>在 [2] 中是 employees 表，在 [3] 中是其字段的含义
+  <li>[2] 为员工表，[3] 为其字段说明
   </li>
 </ul>
 
-<p>该表的内容可能如下所示：</p>
-<p><img src="images/10000000000002D500000045B8BBDC06.png" width="499" height="48" style="width:13.212cm;height:1.258cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D500000045B8BBDC06.png" /></p>
-<p><strong>表 [contributions]</strong></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000053700000171BCB3C6F5.png" width="668" height="185" style="display:inline-block; margin:4px;width:17.662cm;height:4.882cm;" class="odt-zoomable" data-zoom-src="images/100000000000053700000171BCB3C6F5.png" /></td></tr></table>
+<p>该表的内容可能如下：</p>
+<p><img src="images/10000000000002D500000045B8BBDC06.png" width="499" height="47" style="width:13.212cm;height:1.256cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D500000045B8BBDC06.png" /></p>
+<p><strong>表 [cotisations]</strong></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000053700000171BCB3C6F5.png" width="668" height="185" style="display:inline-block; margin:4px;width:17.662cm;height:4.882cm;" class="odt-zoomable" data-zoom-src="images/100000000000053700000171BCB3C6F5.png" /></td></tr></table>
 
 <ul>
-  <li>在 [4] 中，是贡献表；而在 [5] 中，则是该表各字段的含义
+  <li>在 [4] 中，是缴费表；而在 [5] 中，是其字段的含义
   </li>
 </ul>
 
-<p>该表格的内容可能如下所示：</p>
-<p><img src="images/10000000000001CF000000305ED6EA6C.png" width="324" height="34" style="width:8.571cm;height:0.889cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CF000000305ED6EA6C.png" /></p>
+<p>该表的内容可能如下：</p>
+<p><img src="images/10000000000001CF000000305ED6EA6C.png" width="324" height="34" style="width:8.571cm;height:0.891cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CF000000305ED6EA6C.png" /></p>
 <p><strong>表 [indemnites]</strong></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000535000001129FCCE31E.png" width="667" height="137" style="display:inline-block; margin:4px;width:17.635cm;height:3.625cm;" class="odt-zoomable" data-zoom-src="images/1000000000000535000001129FCCE31E.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000535000001129FCCE31E.png" width="667" height="137" style="display:inline-block; margin:4px;width:17.635cm;height:3.625cm;" class="odt-zoomable" data-zoom-src="images/1000000000000535000001129FCCE31E.png" /></td></tr></table>
 
 <ul>
-  <li>在 [6] 中，即津贴表，以及在 [7] 中，其字段的含义
+  <li>在 [6] 中，是津贴表；而在 [7] 中，是其字段的含义
   </li>
 </ul>
 
-<p>该表格的内容可能如下：</p>
-<p><img src="images/10000000000002C300000042137D36D7.png" width="495" height="46" style="width:13.09cm;height:1.222cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002C300000042137D36D7.png" /></p>
-<p>将数据库结构导出到 SQL 文件后，结果如下：</p>
+<p>该表的内容可能如下：</p>
+<p><img src="images/10000000000002C300000042137D36D7.png" width="495" height="46" style="width:13.09cm;height:1.221cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002C300000042137D36D7.png" /></p>
+<p>将数据库结构导出到文件 SQL 后，结果如下：</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1122,7 +1125,7 @@
 <span class="normal"><a href="#__codelineno-0-47">47</a></span>
 <span class="normal"><a href="#__codelineno-0-48">48</a></span>
 <span class="normal"><a href="#__codelineno-0-49">49</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="o">#</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="o">#</span><span class="w"> </span><span class="k">Structure</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">the</span><span class="w"> </span><span class="o">`</span><span class="n">cotisations</span><span class="o">`</span><span class="w"> </span><span class="k">table</span><span class="w"> </span><span class="p">:</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="o">#</span><span class="w"> </span><span class="o">`</span><span class="n">cotisations</span><span class="o">`</span><span class="w"> </span><span class="err">表的结构：</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="o">#</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4"></a>
 <a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="o">`</span><span class="n">cotisations</span><span class="o">`</span><span class="w"> </span><span class="p">(</span>
@@ -1136,7 +1139,7 @@
 <a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="p">)</span><span class="w"> </span><span class="n">ENGINE</span><span class="o">=</span><span class="n">InnoDB</span><span class="w"> </span><span class="n">AUTO_INCREMENT</span><span class="o">=</span><span class="mi">4</span><span class="w"> </span><span class="k">DEFAULT</span><span class="w"> </span><span class="n">CHARSET</span><span class="o">=</span><span class="n">latin1</span><span class="p">;</span>
 <a id="__codelineno-0-14" name="__codelineno-0-14"></a>
 <a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="o">#</span>
-<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="o">#</span><span class="w"> </span><span class="k">Structure</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">the</span><span class="w"> </span><span class="o">`</span><span class="n">indemnites</span><span class="o">`</span><span class="w"> </span><span class="k">table</span><span class="w"> </span><span class="p">:</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="o">#</span><span class="w"> </span><span class="o">`</span><span class="n">indemnites</span><span class="o">`</span><span class="w"> </span><span class="err">表的结构：</span>
 <a id="__codelineno-0-17" name="__codelineno-0-17"></a><span class="o">#</span>
 <a id="__codelineno-0-18" name="__codelineno-0-18"></a>
 <a id="__codelineno-0-19" name="__codelineno-0-19"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="o">`</span><span class="n">indemnites</span><span class="o">`</span><span class="w"> </span><span class="p">(</span>
@@ -1152,7 +1155,7 @@
 <a id="__codelineno-0-29" name="__codelineno-0-29"></a><span class="p">)</span><span class="w"> </span><span class="n">ENGINE</span><span class="o">=</span><span class="n">InnoDB</span><span class="w"> </span><span class="n">AUTO_INCREMENT</span><span class="o">=</span><span class="mi">9</span><span class="w"> </span><span class="k">DEFAULT</span><span class="w"> </span><span class="n">CHARSET</span><span class="o">=</span><span class="n">latin1</span><span class="p">;</span>
 <a id="__codelineno-0-30" name="__codelineno-0-30"></a>
 <a id="__codelineno-0-31" name="__codelineno-0-31"></a><span class="o">#</span>
-<a id="__codelineno-0-32" name="__codelineno-0-32"></a><span class="o">#</span><span class="w"> </span><span class="k">Structure</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">the</span><span class="w"> </span><span class="o">`</span><span class="n">employes</span><span class="o">`</span><span class="w"> </span><span class="k">table</span><span class="w"> </span><span class="p">:</span>
+<a id="__codelineno-0-32" name="__codelineno-0-32"></a><span class="o">#</span><span class="w"> </span><span class="o">`</span><span class="n">employes</span><span class="o">`</span><span class="w"> </span><span class="err">表的结构：</span>
 <a id="__codelineno-0-33" name="__codelineno-0-33"></a><span class="o">#</span>
 <a id="__codelineno-0-34" name="__codelineno-0-34"></a>
 <a id="__codelineno-0-35" name="__codelineno-0-35"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="o">`</span><span class="n">employes</span><span class="o">`</span><span class="w"> </span><span class="p">(</span>
@@ -1171,25 +1174,25 @@
 <a id="__codelineno-0-48" name="__codelineno-0-48"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="o">`</span><span class="n">FK_EMPLOYES_INDEMNITE_ID</span><span class="o">`</span><span class="w"> </span><span class="k">FOREIGN</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">(</span><span class="o">`</span><span class="n">INDEMNITE_ID</span><span class="o">`</span><span class="p">)</span><span class="w"> </span><span class="k">REFERENCES</span><span class="w"> </span><span class="o">`</span><span class="n">indemnites</span><span class="o">`</span><span class="w"> </span><span class="p">(</span><span class="o">`</span><span class="n">ID</span><span class="o">`</span><span class="p">)</span>
 <a id="__codelineno-0-49" name="__codelineno-0-49"></a><span class="p">)</span><span class="w"> </span><span class="n">ENGINE</span><span class="o">=</span><span class="n">InnoDB</span><span class="w"> </span><span class="n">AUTO_INCREMENT</span><span class="o">=</span><span class="mi">7</span><span class="w"> </span><span class="k">DEFAULT</span><span class="w"> </span><span class="n">CHARSET</span><span class="o">=</span><span class="n">latin1</span><span class="p">;</span>
 </code></pre></div></td></tr></table></div>
-<p><a id="refheading91774522158564"></a></p>
+<p><span id="refheading91774522158564" name="refheading91774522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="183-jpa">18.3. <span style="color: #4f81bd">JPA 实体</span></h2>
 <p>在以下架构中</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004F50000011163BB4F74.png" width="635" height="137" style="display:inline-block; margin:4px;width:16.789cm;height:3.612cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F50000011163BB4F74.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F50000011163BB4F74.png" width="635" height="137" style="display:inline-block; margin:4px;width:16.789cm;height:3.612cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F50000011163BB4F74.png" /></td></tr></table>
 
-<p>[Jpa] 层充当了 [dao] 层处理的对象与 Jdbc 驱动程序处理的数据库表中的行之间的桥梁。从数据库表中读取的行会被转换为称为 JPA 实体的对象。反之，在写入过程中，JPA 实体会被转换为表行。这些实体由所有层处理，尤其是 Web 层。因此，我们需要了解它们：</p>
-<p>[Employee] 实体代表 [Employees] 表中的一行</p>
-<p>ID：主键，类型为自动递增VERSION：记录版本号FIRST_NAME：员工名LAST_NAME：员工姓ADDRESS：员工地址ZIP：员工邮政编码CITY：员工所在城市INDEMNITY_ID：指向INDEMNITIES表(ID)的外键  </p>
-<p><img src="images/1000000000000163000000CBCEC3582C.png" width="248" height="142" style="width:6.57cm;height:3.757cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000163000000CBCEC3582C.png" /></p>
-<p>[Employee] 实体如下：</p>
+<p>[Jpa]层在[dao]层处理的对象与Jdbc驱动程序处理的数据库表行之间起着桥梁作用。从数据库中读取的表行被转换为称为Jpa实体的对象。 反之，在写入操作中，JPA 实体会被转换为表中的行。这些实体由所有层（尤其是 Web 层）进行操作。因此，我们需要了解它们：</p>
+<p>实体 [Employe] 代表表 [Employes] 中的一个行</p>
+<p><img src="images/1000000000000163000000CBCEC3582C.png" width="248" height="142" style="width:6.57cm;height:3.761cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000163000000CBCEC3582C.png" /></p>
+<p>ID：自增型主键VERSION：记录的版本号PRENOM：员工的名字NOM：员工的姓氏ADRESSE：员工的地址CP：邮政编码VILLE：所在城市INDEMNITE_ID：指向 INDEMNITES(ID)</p>
+<p>实体 [Employe] 如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> jpa;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">...</span><span style="color:#000000"></span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Entity</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Table(name=</span><span style="color:#2a00ff">&quot;EMPLOYES&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Employe </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Id</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">GeneratedValue(strategy = GenerationType.AUTO)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Long id;</span></span></span>
@@ -1211,11 +1214,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">ManyToOne</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">JoinColumn(name=</span><span style="color:#2a00ff">&quot;INDEMNITE_ID&quot;</span><span style="color:#000000">,nullable=</span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Indemnite indemnite;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Employe() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Employe(String SS, String nom, String prenom, String adresse, String ville, String codePostal, Indemnite indemnite){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setSS(SS);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setNom(nom);</span></span>
@@ -1225,7 +1228,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    setCodePostal(codePostal);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setIndemnite(indemnite);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="color:#2a00ff">&quot;jpa.Employe[id=&quot;</span><span style="color:#000000"> + getId()</span></span></span>
@@ -1239,26 +1242,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    +</span><span style="color:#2a00ff">&quot;,indice=&quot;</span><span style="color:#000000">+getIndemnite().getIndice()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    +</span><span style="color:#2a00ff">&quot;]&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 获取器和设置器</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">   ...  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>我们将忽略针对 [Jpa] 层的 @ 注解。该类的各个字段对应 [EMPLOYEES] 表的各个列。indemnities 字段（第 29 行）反映了 [EMPLOYEES] 表与 [INDEMNITIES] 表之间存在外键关系这一事实。当我们操作一名员工时，也会同时操作其相关赔偿金。</p>
-<p>[Indemnite] 实体是 [INDEMNITIES] 表中某一行数据的对象表示：</p>
-<p>ID：自增主键VERSION：记录版本号BASE_HEURE：每小时待命值班的费用（单位：欧元）DAILY_MAINTENANCE：每日津贴（单位：欧元）MEAL_DAY：每日护理餐费津贴（单位：欧元）PAID_LEAVE_ALLOWANCES：带薪休假津贴。此为应用于基本工资的百分比。  </p>
-<p><img src="images/100000000000019D0000009D663003AE.png" width="266" height="101" style="width:7.04cm;height:2.676cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D0000009D663003AE.png" /></p>
-<p>[Indemnite] 实体如下：</p>
+<p>我们将忽略针对 [Jpa] 层级的 @ 注释。该类的各个字段对应于 [EMPLOYES] 表中的不同列。 indemnites 字段（第 29 行）反映了 [EMPLOYES] 表对 [INDEMNITES] 表具有外键。当操作某位员工时，其津贴信息也会被同步操作。</p>
+<p>实体 [Indemnite] 是表 [INDEMNITES] 中某一行对象的表达式：</p>
+<p><img src="images/100000000000019D0000009D663003AE.png" width="266" height="101" style="width:7.04cm;height:2.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D0000009D663003AE.png" /></p>
+<p>ID 自增型主键VERSIONn° 记录的版本号BASE_HEURE 每小时值班的欧元成本ENTRETIEN_JOUR 每天值班的欧元津贴REPAS_JOUR 每天值班的欧元餐费津贴INDEMNITES_CP 带薪休假津贴。这是一个应用于基本工资的百分比。</p>
+<p>实体 [Indemnite] 如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> jpa;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">...</span><span style="color:#000000"></span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Entity</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Table(name=</span><span style="color:#2a00ff">&quot;INDEMNITES&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Indemnite </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Id</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">GeneratedValue(strategy = GenerationType.AUTO)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Long id;</span></span></span>
@@ -1275,10 +1278,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> repasJour;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Column(name=</span><span style="color:#2a00ff">&quot;INDEMNITES_CP&quot;</span><span style="color:#000000">,nullable=</span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> indemnitesCP;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Indemnite() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Indemnite(</span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> indice, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> baseHeure, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> entretienJour, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> repasJour, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> indemnitesCP){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setIndice(indice);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setBaseHeure(baseHeure);</span></span>
@@ -1298,26 +1301,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    +</span><span style="color:#2a00ff">&quot;,indemnités CP=&quot;</span><span style="color:#000000">+getIndemnitesCP()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    + </span><span style="color:#2a00ff">&quot;]&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 获取器和设置器</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">....</span>  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>该类的各个字段反映了 [INDEMNITIES] 表的各个列。</p>
-<p>[Cotisation] 实体是 [COTISATIONS] 表中某一行在对象层面的表示：</p>
-<p>ID：主键，类型为自动递增VERSION：记录版本号SECU：社会保险缴费率（百分比）socialPENSION：养老金缴费率CSGD：一般社会保险缴费率Generalized Deductible：一般社会保险免赔额CSGRDS：社会债务偿还缴费率  </p>
-<p><img src="images/100000000000017C000000916AACFD59.png" width="266" height="102" style="width:7.04cm;height:2.686cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017C000000916AACFD59.png" /></p>
-<p>[Contribution] 实体的结构如下：</p>
+<p>该类的各个字段对应于表 [INDEMNITES] 的不同列。</p>
+<p>实体 [Cotisation] 是表 [COTISATIONS] 中某一行对应的表达式：</p>
+<p><img src="images/100000000000017C000000916AACFD59.png" width="266" height="101" style="width:7.04cm;height:2.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017C000000916AACFD59.png" /></p>
+<p>ID自增型主键VERSION记录版本号SECU （百分比）社会保险缴费率RETRAITE养老保险缴费率CSGD可抵扣的通用社会缴费率CSGRD通用社会缴费率及社会债务偿还缴费率</p>
+<p>实体 [Cotisation] 如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> jpa;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">...</span><span style="color:#000000"></span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Entity</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#646464">@</span><span style="color:#000000">Table(name=</span><span style="color:#2a00ff">&quot;COTISATIONS&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Cotisation </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Id</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">GeneratedValue(strategy = GenerationType.AUTO)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Long id;</span></span></span>
@@ -1332,33 +1335,33 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> secu;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Column(name=</span><span style="color:#2a00ff">&quot;RETRAITE&quot;</span><span style="color:#000000">,nullable=</span><span style="font-weight:bold;color:#7f0055">false</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> retraite;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Cotisation() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Cotisation(</span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> csgrds, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> csgd, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> secu, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> retraite){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setCsgrds(csgrds);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setCsgd(csgd);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setSecu(secu);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setRetraite(retraite);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="color:#2a00ff">&quot;jpa.Cotisation[id=&quot;</span><span style="color:#000000"> + getId() + </span><span style="color:#2a00ff">&quot;,version=&quot;</span><span style="color:#000000"> + getVersion()+</span><span style="color:#2a00ff">&quot;,csgrds=&quot;</span><span style="color:#000000">+getCsgrds()+</span><span style="color:#2a00ff">&quot;&quot;</span><span style="color:#000000"> +</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#2a00ff">&quot;,csgd=&quot;</span><span style="color:#000000">+getCsgd()+</span><span style="color:#2a00ff">&quot;,secu=&quot;</span><span style="color:#000000">+getSecu()+</span><span style="color:#2a00ff">&quot;,retraite=&quot;</span><span style="color:#000000">+getRetraite()+</span><span style="color:#2a00ff">&quot;]&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 获取器和设置器</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  ...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>该类的各个字段对应 [INDEMNITES] 表中的不同列。</p>
-<p><a id="refheading87353112820228"></a>
-<a id="mode-calcul-salaire"></a></p>
-<h2 id="184">18.4. <span style="color: #4f81bd">基于...的方法来计算保育员的薪资</span></h2>
-<p>我们将编写一个 Web 应用程序，该应用程序允许我们根据三项信息计算员工的薪资：</p>
+<p>该类别的各个字段对应于表 [INDEMNITES] 的不同列。</p>
+<p><span id="refheading87353112820228" name="refheading87353112820228" class="odt-bookmark-anchor"></span>
+<span id="mode-calcul-salaire" name="mode-calcul-salaire" class="odt-bookmark-anchor"></span></p>
+<h2 id="184">18.4. <span style="color: #4f81bd">保育员工资的计算方式</span></h2>
+<p>我们将编写的Web应用程序将允许我们根据三项信息计算员工的工资：</p>
 <ul>
   <li>员工的指数
   </li>
@@ -1368,86 +1371,82 @@
   </li>
 </ul>
 
-<p>以下是薪资计算的截图：</p>
-<p><img src="images/100000000000031A00000345E4F75BE3.png" width="556" height="586" style="width:14.711cm;height:15.508cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000031A00000345E4F75BE3.png" /></p>
-<p>接下来我们将介绍计算保育员月薪的方法。此方法并非用于实际应用。作为示例，我们将以玛丽·朱维纳尔女士的薪资为例，她在该薪资周期内工作了20天，共计150小时。</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">计算时考虑了以下因素：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">[<span style="background-color:#ffcc99">TOTALHOURS</span>]：当月总工作小时数</span></span>
+<p>以下是薪资计算的屏幕截图：</p>
+<p><img src="images/100000000000031A00000345E4F75BE3.png" width="556" height="586" style="width:14.711cm;height:15.499cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000031A00000345E4F75BE3.png" /></p>
+<p>下面介绍家庭保姆月薪的计算方法。此方法并非实际使用的计算方式。我们以玛丽·朱维纳尔女士为例，她在当月工作了20天，共计150小时。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">计算中考虑了以下要素：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">[<span style="background-color:#ffcc99">TOTALHEURES</span>]: total des heures travaillées dans le mois</span></span>
 </code></pre></div>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">[<span style="background-color:#ffcc99">TOTALDAYS</span>]：当月总工作日数</span></span>
-</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>[TOTALHOURS]=150
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>[TOTALDAYS] = 20
+<span class="odt-code-line"><span class="odt-code-line-content">[<span style="background-color:#ffcc99">TOTALJOURS</span>]: total des jours travaillés dans le mois</span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>[TOTALHEURES]=150
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>[TOTALJOURS]= 20
 </code></pre></div>
-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">该</div><div style="margin:0 0 0.5em 0">由以下公式计算</div><div style="margin:0 0 0.5em 0"> ：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>[BASESALARY]=([TOTALHOURS]*[HOURLYRATE])*(1+[CPALLOWANCE]/100)
+</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">幼儿园助理的</div><div style="margin:0 0 0.5em 0">由以下公式给出</div><div style="margin:0 0 0.5em 0"> ：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#ffcc99">[SALAIREBASE]=([TOTALHEURES]*[BASEHEURE])*(1+[INDEMNITESCP]/100)</span><span style="background-color:#ffcc99"></span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>[SALAIREBASE]=(150*[2.1])*(1+0.15)= 362,25
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>[BASESALARY]=(150*[2.1])*(1+0.15)= 362.25
-</code></pre></div>
-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">需从该基本工资中扣除一定数额的社会保险费</div><div style="margin:0 0 0.5em 0">必须从该基本工资中扣除</div><div style="margin:0 0 0.5em 0">：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">一般社会保险费及偿还社会债务的缴费：<span style="background-color:#ffcc99">[BASESALARY]*[CSGRDS/100]</span></span></span>
-</code></pre></div>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">应扣缴的一般社会保险费：<span style="background-color:#ffcc99">[BASESALARY]*[CSGD/100]</span></span></span>
+</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">需从该工资中扣除一定数额的社会保险费</div><div style="margin:0 0 0.5em 0">需从该</div><div style="margin:0 0 0.5em 0">：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">Contribution sociale généralisée et contribution au remboursement de la dette sociale : <span style="background-color:#ffcc99">[SALAIREBASE]*[CSGRDS/100]</span></span></span>
 </code></pre></div>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">社会保障、遗属抚恤金、养老金：<span style="background-color:#ffcc99">[基本工资]*[社会保障/100]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Contribution sociale généralisée déductible : <span style="background-color:#ffcc99">[SALAIREBASE]*[CSGD/100]</span></span></span>
 </code></pre></div>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">补充养老金 + AGPF + 失业保险：<span style="background-color:#ffcc99">[基本工资]*[养老金/100]</span></span></span>
-</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>CSGRDS：12.64
+<span class="odt-code-line"><span class="odt-code-line-content">Sécurité sociale, veuvage, vieillesse : <span style="background-color:#ffcc99">[SALAIREBASE]*[SECU/100]</span></span></span>
+</code></pre></div>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">Retraite Complémentaire + AGPF + Assurance Chômage : <span style="background-color:#ffcc99">[SALAIREBASE]*[RETRAITE/100]</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>CSGRDS : 12,64
 </code></pre></div>
 </div>
 <div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>CSGD：22.28
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>CSGD : 22,28
 </code></pre></div>
 </div>
 <div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>社会保障：34.02
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Sécurité sociale : 34,02
 </code></pre></div>
 </div>
 <div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>养老金：28.55
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Retraite : 28,55
 </code></pre></div>
-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">社会保障缴费总额：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>[SOCIALCONTRIBUTIONS] = [BASESALARY] * (CSGRDS + CSGD + SECU + RETIREMENT) / 100
+</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">社会保险费总额：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#ffcc99">[COTISATIONSSOCIALES]=[SALAIREBASE]*(CSGRDS+CSGD+SECU+RETRAITE)/100</span><span style="background-color:#ffcc99"></span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>[COTISATIONSSOCIALES]=97,48
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>[SOCIALCONTRIBUTIONS]=97.48
+</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">此外，保育员有权</div><div style="margin:0 0 0.5em 0">每工作一天，可获得</div><div style="margin:0 0 0.5em 0">生活津贴以及</div><div style="margin:0 0 0.5em 0">。因此，她将获得</div><div style="margin:0 0 0.5em 0"> 如下：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#ffcc99">[</span><span style="background-color:#ffcc99">Indemnités</span><span style="background-color:#ffcc99">]=[TOTALJOURS]*(ENTRETIENJOUR+REPASJOUR)</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>[INDEMNITES]=104
 </code></pre></div>
-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">此外，保育员有权</div><div style="margin:0 0 0.5em 0">每日</div><div style="margin:0 0 0.5em 0">以及一笔餐费补贴</div><div style="margin:0 0 0.5em 0">。因此，她获得的</div><div style="margin:0 0 0.5em 0"> ：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>[津贴] = [总天数] * (每日生活费 + 每日餐费)
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>[津贴总额]=104
-</code></pre></div>
-</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">最终，支付给保育员的净薪资如下：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>[基本工资] - [社会保险费] + [津贴]
-</code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>[净薪]=368.77
+</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">最终，应支付给保育员的净工资如下：</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#ffcc99">[SALAIREBASE]-[COTISATIONSSOCIALES]+[INDEMNITÉS]</span><span style="background-color:#ffcc99"></span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>[salaire NET]=368,77
 </code></pre></div>
 </div></td></tr></table>
 
-<p><a id="refheading91776522158564"></a></p>
-<h2 id="185">18.5. <span style="color: #4f81bd">[业务]层接口</span></h2>
-<p>让我们来看看我们正在构建的应用程序的架构：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005060000011099A38967.png" width="643" height="136" style="display:inline-block; margin:4px;width:17.013cm;height:3.598cm;" class="odt-zoomable" data-zoom-src="images/10000000000005060000011099A38967.png" /></td></tr></table>
+<p><span id="refheading91776522158564" name="refheading91776522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="185-metier">18.5. <span style="color: #4f81bd">[métier] 层的接口</span></h2>
+<p>让我们回顾一下我们正在构建的应用程序架构：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005060000011099A38967.png" width="643" height="136" style="display:inline-block; margin:4px;width:17.013cm;height:3.598cm;" class="odt-zoomable" data-zoom-src="images/10000000000005060000011099A38967.png" /></td></tr></table>
 
-<p>[Web / Struts 2] 层与 [业务] 层的接口进行通信。具体如下：</p>
+<p>[web / struts 2] 层与 [métier] 层的接口进行通信。该接口如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.List;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> jpa.Employe;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">interface</span><span style="color:#000000"> IMetier {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// get your payslip</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 获取工资单</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  FeuilleSalaire calculerFeuilleSalaire(String SS, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> nbHeuresTravaillées, </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> nbJoursTravaillés );</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// list of employees</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 员工列表</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  List&lt;Employe&gt; findAllEmployes();</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
@@ -1459,74 +1458,74 @@
   </li>
 </ul>
 
-<p><em>calcul</em>atePaystub 方法返回以下 [Paystub] 类的实例：</p>
+<p>方法 <em>calculerFeuillesalaire</em> 返回以下 [FeuilleSalaire] 类的实例：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.Serializable;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> jpa.Cotisation;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> jpa.Employe;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> FeuilleSalaire </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// private fields</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 私有字段</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Employe employe;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Cotisation cotisation;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> ElementsSalaire elementsSalaire;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// manufacturers</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 构造函数</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> FeuilleSalaire() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> FeuilleSalaire(Employe employe, Cotisation cotisation,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">          ElementsSalaire elementsSalaire) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setEmploye(employe);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setCotisation(cotisation);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setElementsSalaire(elementsSalaire);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// toString</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> </span><span style="color:#2a00ff">&quot;[&quot;</span><span style="color:#000000"> + employe + </span><span style="color:#2a00ff">&quot;,&quot;</span><span style="color:#000000"> + cotisation + </span><span style="color:#2a00ff">&quot;,&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            + elementsSalaire + </span><span style="color:#2a00ff">&quot;]&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 获取器和设置器</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ...</span><span style="color:#000000"></span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <p>工资单包含以下信息：</p>
 <ul>
-  <li>第10行：关于正在计算薪资的员工的信息
+  <li>第 10 行：待计算工资的员工信息
   </li>
-  <li>第11行：各项缴费率
+  <li>第 11 行：各种缴费率
   </li>
-  <li>第12行：工资构成
+  <li>第 12 行：工资构成要素
   </li>
 </ul>
 
-<p>[ElementsSalaire] 类如下：</p>
+<p>类 [ElementsSalaire] 如下所示：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.Serializable;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> ElementsSalaire </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> Serializable{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// private fields</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 私有字段</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> salaireBase;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> cotisationsSociales;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> indemnitesEntretien;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> indemnitesRepas;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> salaireNet;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// manufacturers</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 构造函数</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> ElementsSalaire() {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> ElementsSalaire(</span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> salaireBase, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> cotisationsSociales,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> indemnitesEntretien, </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> indemnitesRepas,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">double</span><span style="color:#000000"> salaireNet) {</span></span></span>
@@ -1536,7 +1535,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    setIndemnitesRepas(indemnitesRepas);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    setSalaireNet(salaireNet);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// toString</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
@@ -1544,39 +1543,39 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      + indemnitesEntretien + </span><span style="color:#2a00ff">&quot;,indemnités de repas=&quot;</span><span style="color:#000000"> + indemnitesRepas + </span><span style="color:#2a00ff">&quot;,salaire net=&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      + salaireNet + </span><span style="color:#2a00ff">&quot;]&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// getter 和 setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ...</span><span style="color:#000000"></span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
 <ul>
-  <li>第 8-12 行：薪资构成
+  <li>第8-12行：工资构成
   </li>
 </ul>
 
-<p><a id="refheading91778522158564"></a></p>
-<h2 id="186-spring">18.6. <span style="color: #4f81bd">Spring 配置文件</span></h2>
-<p>[业务、DAO、JPA] 层面的集成由以下 Spring 配置文件负责：</p>
+<p><span id="refheading91778522158564" name="refheading91778522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="186-spring">18.6. <span style="color: #4f81bd">Spring配置文件</span></h2>
+<p>[métier, dao, jpa] 层的集成由以下 Spring 配置文件实现：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800080">&lt;beans</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.springframework.org/schema/beans</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns:xsi</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.w3.org/2001/XMLSchema-instance</span><span style="color:#800080">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xmlns:tx</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.springframework.org/schema/tx</span><span style="color:#800080">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xsi:schemaLocation</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/tx http://www.springframework.org/schema/tx/spring-tx-2.0.xsd</span><span style="color:#800080">&quot;&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 应用层 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- application layers --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- business --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- 业务 --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">metier</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">metier.Metier</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">employeDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">ref</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">employeDao</span><span style="color:#800080">&quot;/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">cotisationDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">ref</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">cotisationDao</span><span style="color:#800080">&quot;/&gt;</span><span style="color:#000000">  </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!--  dao --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- DAO --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">employeDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">dao.EmployeDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">indemniteDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">dao.IndemniteDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">cotisationDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">dao.CotisationDao</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- configuration JPA --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 配置JPA --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">entityManagerFactory</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">dataSource</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">ref</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">dataSource</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">jpaVendorAdapter</span><span style="color:#800080">&quot;&gt;</span></span></span>
@@ -1588,32 +1587,32 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">org.springframework.instrument.classloading.InstrumentationLoadTimeWeaver</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;/property&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- the DBCP data source --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 数据源DBCP --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">dataSource</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">org.apache.commons.dbcp.BasicDataSource</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">destroy-method</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">close</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">driverClassName</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">com.mysql.jdbc.Driver</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">url</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">jdbc:mysql://localhost:3306/dbpam_hibernate</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">username</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">root</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">password</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- transaction manager --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 事务管理器 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;tx:annotation-driven</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">transaction-manager</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">txManager</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">txManager</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">org.springframework.orm.jpa.JpaTransactionManager</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">entityManagerFactory</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">ref</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">entityManagerFactory</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- translation of exceptions --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 异常转换 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- persistence --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 持久化 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">org.springframework.orm.jpa.support.PersistenceAnnotationBeanPostProcessor</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/beans&gt;</span></span>
 </code></pre></div>
 
-<p>我们不会尝试解释此配置。它是 [业务、DAO、JPA] 层实例化和集成的必要条件。因此，依赖于这些层的 Web 应用程序必须采用此配置。请注意，第 32– –37 行配置了数据库的 JDBC 属性。希望更改数据库的读者必须修改这些行。</p>
-<p>有关此配置的更多信息，请参阅文档<strong>《Java EE 5 入门》</strong>，该文档可通过以下网址获取：[http://tahe.developpez.com/java/javaee]。</p>
+<p>我们不会在此解释该配置。它是实例化和集成[métier, dao, jpa]层所必需的。 因此，将基于这些层的Web应用程序必须采用此配置。请注意，第32至37行配置了数据库的JDBC属性。若读者希望更换数据库，则需修改这些行。</p>
+<p>有关此配置的更多信息，请参阅文档《<strong>Java EE 5 入门》</strong>，该文档可通过网址 [http://tahe.developpez.com/java/javaee] 获取。</p>
 
 
 

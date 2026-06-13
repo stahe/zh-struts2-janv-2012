@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/zh-struts2-janv-2012/hii-15---struts-2--spring-iheng.html">
+        <link rel="canonical" href="https://stahe.github.io/zh-struts2-janv-2012/hii-15---struts-2-u-spring-eiheng.html">
       
       
         <link rel="prev" href="hii-13---aouoehangiaen.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>17. 示例 15 – Struts 2 / Spring 集成 - 通过示例了解 Struts 2</title>
+        <title>17. 示例 15 – Struts 2 与 Spring 的集成 - 通过示例了解 Struts 2</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              17. 示例 15 – Struts 2 / Spring 集成
+              17. 示例 15 – Struts 2 与 Spring 的集成
             
           </span>
         </div>
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -751,7 +753,7 @@
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -762,14 +764,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link md-nav__link--active">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -806,22 +808,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#172" class="md-nav__link">
+  <a href="#172-configuration" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.2. 配置
+        17.2. Configuration
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="17.2. 配置">
+    <nav class="md-nav" aria-label="17.2. Configuration">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#1721-webxml" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.2.1. [web.xml] 文件
+        17.2.1. 文件 [web.xml]
       
     </span>
   </a>
@@ -832,7 +834,7 @@
   <a href="#1722-strutsxml" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.2.2. [struts.xml] 文件
+        17.2.2. 文件 [struts.xml]
       
     </span>
   </a>
@@ -843,7 +845,7 @@
   <a href="#1723-examplexml" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.2.3. [example.xml] 文件
+        17.2.3. 文件 [example.xml]
       
     </span>
   </a>
@@ -859,7 +861,7 @@
   <a href="#173-contextjsp" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.3. [Context.jsp] 视图
+        17.3. 视图 [Context.jsp]
       
     </span>
   </a>
@@ -919,14 +921,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -1010,61 +1012,61 @@
 
 
 
-<p><a id="refheading91754522158564"></a></p>
-<h1 id="17-15-struts-2-spring">17. <span style="color: #365f91">示例 15 – Struts 2 / Spring 集成</span></h1>
-<p>在之前的示例中，我们没有在所有用户的所有请求之间共享任何<em>应用程序作用域</em>的数据。我们将在这里展示一个这样的示例。为了实现这一点，我们将使用 Spring 框架 [http://www.springsource.org/]。Spring 是一个极其有价值的工具。在这个示例中，我们只展示了它的一小部分。后面的示例将更广泛地使用它。</p>
-<p>本应用程序的目的是展示<em>应用程序作用域内的</em>数据。</p>
-<p><a id="refheading91756522158564"></a></p>
+<p><span id="refheading91754522158564" name="refheading91754522158564" class="odt-bookmark-anchor"></span></p>
+<h1 id="17-15-struts-2-spring">17. <span style="color: #365f91">示例 15 – Struts 2 与 Spring 的集成</span></h1>
+<p>在前面的示例中，我们没有所有用户的所有请求共享的范围数据。这里我们展示一个示例。为了实现这一点，我们使用 Spring 框架。Spring 是一个非常有价值的工具。 本示例仅展示了其中极小的一部分。后续示例将更深入地运用它。</p>
+<p>本应用程序的目的是显示 <em>Application</em> 范围内的数据。</p>
+<p><span id="refheading91756522158564" name="refheading91756522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="171-netbeans">17.1. <span style="color: #4f81bd">NetBeans 项目</span></h2>
 <p>该应用程序的 NetBeans 项目如下：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005020000029A34360EF5.png" width="641" height="333" style="display:inline-block; margin:4px;width:16.96cm;height:8.811cm;" class="odt-zoomable" data-zoom-src="images/10000000000005020000029A34360EF5.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005020000029A34360EF5.png" width="641" height="333" style="display:inline-block; margin:4px;width:16.96cm;height:8.811cm;" class="odt-zoomable" data-zoom-src="images/10000000000005020000029A34360EF5.png" /></td></tr></table>
 
 <ul>
   <li>在 [1] 中：
   </li>
-  <li>用于配置 Web 应用程序的 [web.xml] 文件将与之前版本有所不同
+  <li>用于配置Web应用程序的[web.xml]文件将与之前版本相比有所更新
   </li>
-  <li>[applicationContext.xml] 是 Spring 配置文件
+  <li>[applicationContext.xml] 是 Spring 的配置文件
   </li>
-  <li>在 [2] 中：[Context.jsp] 视图，将显示应用程序范围的数据
+  <li>在 [2] 中：视图 [Context.jsp] 将显示应用范围内的数据
   </li>
   <li>在 [3] 中：
   </li>
   <li>消息文件 [messages.properties]
   </li>
-  <li>Struts 主配置文件 [struts.xml]。与之前的应用程序相比将有所变化。
+  <li>Struts的主配置文件 [struts.xml]。与之前的应用程序相比将有所变化。
   </li>
   <li>在 [4] 中：
   </li>
-  <li>Struts 动作 [Action1.java]
+  <li>Struts 操作 [Action1.java]
   </li>
-  <li>[Config.java] 类，用于存储应用程序范围的数据
+  <li>[Config.java] 类，用于存储应用程序作用域数据
   </li>
-  <li>辅助 Struts 配置文件 [example.xml]
+  <li>Struts 辅助配置文件 [example.xml]
   </li>
   <li>在 [5] 中：Struts 2 库
   </li>
   <li>在 [6] 中：
   </li>
-  <li>Spring 所需的归档文件 [spring-core, spring-context, spring-beans, spring-web, commons-logging]
+  <li>Spring所需的压缩包 [spring-core, spring-context, spring-beans, spring-web, commons-logging]
   </li>
-  <li>Struts 2 的 Spring 插件归档文件。用于实现 Spring 与 Struts 2 的集成 [struts2-spring-plugin]
+  <li>Struts 2 的 Spring 插件归档。支持 Spring 与 Struts 2 的集成 [struts2-spring-plugin]
   </li>
 </ul>
 
 <p>与之前版本相比：</p>
 <ul>
-  <li>您必须将这些存档文件添加到项目中
+  <li>需向项目中添加压缩包
   </li>
-  <li>修改 [web.xml] 和 [struts.xml] 文件
+  <li>修改文件 [web.xml] 和 [struts.xml]
   </li>
 </ul>
 
-<p><a id="refheading91758522158564"></a></p>
-<h2 id="172">17.2. <span style="color: #4f81bd">配置</span></h2>
-<p><a id="refheading91760522158564"></a></p>
-<h3 id="1721-webxml">17.2.1. <span style="color: #4f81bd"><strong>[web.xml] 文件</strong></span></h3>
-<p>[web.xml] 文件的更改如下：</p>
+<p><span id="refheading91758522158564" name="refheading91758522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="172-configuration">17.2. <span style="color: #4f81bd">Configuration</span></h2>
+<p><span id="refheading91760522158564" name="refheading91760522158564" class="odt-bookmark-anchor"></span></p>
+<h3 id="1721-webxml">17.2.1. <span style="color: #4f81bd">文件 [web.xml]</span></h3>
+<p>文件 [web.xml] 的变更如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#008080">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">web-app</span> <span style="color:#7f007f">id</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;WebApp_9&quot;</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;2.4&quot;</span> <span style="color:#7f007f">xmlns</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://java.sun.com/xml/ns/j2ee&quot;</span> <span style="color:#7f007f">xmlns:xsi</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://www.w3.org/2001/XMLSchema-instance&quot;</span> <span style="color:#7f007f">xsi:schemaLocation</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -1075,7 +1077,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">filter</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">filter-mapping</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">filter-name</span><span style="color:#008080">&gt;</span><span style="color:#000000">struts2</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">filter-name</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">url-pattern</span><span style="color:#008080">&gt;</span><span style="color:#000000">/*</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">url-pattern</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;url-pattern&gt;/*&lt;/url-pattern&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">filter-mapping</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">listener</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">listener-class</span><span style="color:#008080">&gt;</span><span style="color:#000000">org.springframework.web.context.ContextLoaderListener</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">listener-class</span><span style="color:#008080">&gt;</span></span></span>
@@ -1083,66 +1085,66 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">web-app</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>更改发生在第 12–14 行。向 Web 应用程序中添加了一个<em>监听器</em>。当 Web 应用程序启动时，实现<em>该监听器的</em>类将被实例化。这是一个 Spring 类。该类将使用 [WEB-INF/applicationContext.xml] 文件。该文件内容如下：</p>
+<p>修改发生在第12至14行。一个<em>名为listener的</em>文件被添加到Web应用程序中。当Web应用程序启动时，实现该<em>listener的</em>类将被实例化。 这是一个 Spring 类。该类将调用文件 [WEB-INF/applicationContext.xml]。该文件内容如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800080">&lt;beans</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.springframework.org/schema/beans</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns:xsi</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.w3.org/2001/XMLSchema-instance</span><span style="color:#800080">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xmlns:tx</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.springframework.org/schema/tx</span><span style="color:#800080">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">       </span><span style="color:#808000">xsi:schemaLocation</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/tx http://www.springframework.org/schema/tx/spring-tx-2.0.xsd</span><span style="color:#800080">&quot;&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- application scope bean configuration --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 应用程序范围 Bean 的配置 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">config</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">example.Config</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">nbMaxUsers</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">10</span><span style="color:#800080">&quot;/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/beans&gt;</span></span>
 </code></pre></div>
 
 <ul>
-  <li>Spring 配置文件具有根标签 <i>&lt;beans&gt;</i>（第 2 行和第 11 行）。<i>Bean</i> 可以被视为对象。Spring 会实例化该配置文件中找到的所有对象（<i>Bean</i>）。它仅在 Web 应用程序启动时 Spring<i> 监听器</i>被调用时执行一次此操作。
+  <li>Spring配置文件的根标签为<i>&lt;beans&gt;</i>（第2行和第11行）。 我们可以将 <i>beans</i> 理解为“对象”。Spring 会实例化该配置文件中找到的所有对象（<i>bean</i>）。这一操作仅在 Web 应用程序启动时 Spring 加载 <i>listener</i> 时执行一次。
   </li>
-  <li>第 7–9 行：定义了一个名为 <i>config</i>（id）的 Bean。config Bean 与 [example.Config]<i> 类</i>相关联。Spring 将实例化该类。
+  <li>第7-9行：定义了一个<i>名为config</i>（ID）的Bean。该配置Bean与类（<i>class</i>）[example.Config]相关联。Spring将实例化该类。
   </li>
-  <li>第 8 行：定义 [example.Config] 类的属性。Spring 将调用 <i>[example.Config].setNbMaxUsers(10)</i> 方法。因此，该类中必须存在 <i>setNbMaxUsers</i> 方法。其定义如下：
+  <li>第 8 行：定义了类 [example.Config] 的一个属性。Spring 将调用方法 <i>[example.Config].setNbMaxUsers(10)</i>。 因此，该类中必须存在 <i>setNbMaxUsers</i> 方法。该方法如下：
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> example;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Config {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> nbMaxUsers;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> getNbMaxUsers() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> nbMaxUsers;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> setNbMaxUsers(</span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> nbMaxUsers) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.nbMaxUsers = nbMaxUsers;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>该类仅定义了一个字段 <em>nbMaxUsers</em> 及其 <em>get</em> 和 <em>set</em> 方法。如果您一直跟随教程操作，那么在 Web 应用程序启动时，会实例化一个 [Config] 类的实例，并将 <em>nbMaxUsers</em> 字段的值设为 10。 虽然我们只定义了一个字段，但这已足以满足演示需求。我们希望展示：这个字段（可表示最大用户数）属于<em>应用程序作用域</em>的数据，所有操作均可访问。接下来我们将通过 [Action1] 操作演示这一点。</p>
-<p><a id="refheading91762522158564"></a></p>
-<h3 id="1722-strutsxml">17.2.2. <span style="color: #4f81bd">[struts.xml] 文件</span></h3>
+<p>该类仅定义了一个字段 nbMaxUsers，以及其关联的 <em>get</em> 和 <em>set</em>。 如果大家跟上了之前的说明，那么在 Web 应用程序启动时，会实例化一个 [Config] 类的实例，其 <em>nbMaxUsers</em> 字段的值为 10。 虽然我们只定义了一个字段，但这已足以满足演示需求。我们希望说明，该字段（可能代表最大用户数）属于 <em>Application</em> 作用域，所有操作均可访问该数据。我们将通过操作 [Action1] 来演示这一点。</p>
+<p><span id="refheading91762522158564" name="refheading91762522158564" class="odt-bookmark-anchor"></span></p>
+<h3 id="1722-strutsxml">17.2.2. <span style="color: #4f81bd">文件 [struts.xml]</span></h3>
 <p>Struts 的主配置文件如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span> <span style="color:#008080">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">struts</span> <span style="color:#808080">PUBLIC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008080">&quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#3f7f5f">&quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- internationalization --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 国际化 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">constant</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts.custom.i18n.resources&quot;</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;messages&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- spring integration --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- Spring 集成 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">constant</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts.objectFactory.spring.autoWire&quot;</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;name&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">include</span> <span style="color:#7f007f">file</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example/example.xml&quot;</span><span style="color:#008080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">package</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;default&quot;</span> <span style="color:#7f007f">namespace</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/&quot;</span> <span style="color:#7f007f">extends</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts-default&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">default-action-ref</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;index&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">action</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;index&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -1152,77 +1154,77 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">result</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">action</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">package</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>只有第 10 行与该文件的先前版本不同。它定义了一个 Struts 常量。由 Spring 实例化的对象可以注入到其他对象中。这就是 Spring 的根本基础。在此，Spring 创建的 [Config] 对象的引用可以注入到 Struts 对象中。这就是 Struts 2 的 Spring 插件发挥作用的地方，它确保了 Spring 与 Struts 的集成。</p>
-<p>第 10 行表明，Spring 对象将通过名称（<em>值</em>）自动注入到 Struts 对象中（<em>自动装配</em>）。让我们回到 [applicationContext.xml] 配置文件：</p>
+<p>仅第 10 行与该文件的前几个版本不同。它定义了一个 Struts 常量。 由 Spring 实例化的对象可以注入到其他对象中。这正是 Spring 的核心原理。在此，Spring 创建的 [Config] 类型对象的引用将被注入到 Struts 对象中。这就是 Struts 2 的 Spring 插件发挥作用的地方，它确保了 Spring 与 Struts 的集成。</p>
+<p>第 10 行表明，Spring 对象将通过名称（<em>value</em>）自动注入到 Struts 对象（<em>autowire</em>）中。让我们回到配置文件 [applicationContext.xml]：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800080">&lt;!-- configuration des beans de portée application --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- 应用程序作用域 Bean 的配置 --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;bean</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">id</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">config</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">class</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">example.Config</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;property</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">nbMaxUsers</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">10</span><span style="color:#800080">&quot;/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/bean&gt;</span></span></span>
 </code></pre></div>
 
-<p>Struts 2 所指的 Bean 名称实际上就是这里的 <em>ID</em>。因此，在此情况下，实例化的 [Config] Bean 被命名为 <em>config</em>。</p>
-<p>[Action1.java] 动作代码如下：</p>
+<p>Struts 2 所称的 Bean 名称，在此实际上是 <em>id</em>。因此，此处实例化的 [Config] 类型的 Bean 名称为 <em>config</em>。</p>
+<p>[Action1.java] 动作如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> example;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.opensymphony.xwork2.ActionSupport;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">...</span><span style="color:#000000"></span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Action1 </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> ActionSupport </span><span style="font-weight:bold;color:#7f0055">implements</span><span style="color:#000000"> SessionAware, RequestAware, ParameterAware {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// constructor without parameters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 无参构造器</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Action1() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#000000"></span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// Session, Request, Parametres</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 会话、请求、参数</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Map&lt;String, Object&gt; session;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Map&lt;String, Object&gt; request;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Map&lt;String, String[]&gt; parameters;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> Config config;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String execute() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#3f7f5f">....</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// request</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// 请求</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    request.put(</span><span style="color:#2a00ff">&quot;nbMaxUsers&quot;</span><span style="color:#000000">, config.getNbMaxUsers());</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// display page JSP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// 页面显示 JSP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> SUCCESS;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Config getConfig() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> config;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> setConfig(Config config) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.config = config;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>[Action1] 操作与上一应用程序中的完全相同，仅有以下细微差异：</p>
+<p>操作 [Action1] 与前一个应用程序中的操作完全相同，仅存在以下细微差异：</p>
 <ul>
-  <li>第 15 行：已添加一个<i>配置</i>字段。由于该字段的名称与 Spring 实例化的 Bean 相同，因此该字段将自动获得对该对象的引用。这样，该 Action 就可以访问应用程序配置，或者更广泛地说，访问<i>应用程序范围</i>的数据。
+  <li>第 15 行：新增了一个名为<i> config</i> 的字段。由于该字段名称与 Spring 实例化的 Bean 名称一致，因此该字段将自动获得该对象的引用。这样，该操作即可访问应用程序配置，或者更普遍地说，访问作用域为 <i>Application</i> 的数据。
   </li>
-  <li>第 31 行：Spring 将通过其 <i>set</i> 方法实例化 <i>config</i> 字段。因此该字段必须存在。
+  <li>第 31 行：Spring 将通过其 <i>set</i> 方法实例化 <i>config</i> 字段。因此该方法必须存在。
   </li>
-  <li>第 21 行：该操作访问<i>应用范围</i>的信息。我们将最大用户数 <i>nbMaxUsers</i> 包含在请求中，以便 [Context.jsp] 视图能够显示该数值。
+  <li>第 21 行：该操作访问作用域 <i>Application</i> 中的信息。我们将最大用户数 <i>nbMaxUsers</i> 放入查询中，以便视图 [Context.jsp] 能够显示该数据。
   </li>
 </ul>
 
-<p><a id="refheading91764522158564"></a></p>
-<h3 id="1723-examplexml">17.2.3. <span style="color: #4f81bd">[example.xml] 文件</span></h3>
-<p>辅助 Struts 配置文件与上一版本完全相同：</p>
+<p><span id="refheading91764522158564" name="refheading91764522158564" class="odt-bookmark-anchor"></span></p>
+<h3 id="1723-examplexml">17.2.3. <span style="color: #4f81bd">文件 [example.xml]</span></h3>
+<p>Struts 的辅助配置文件与上一版本相同：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span> <span style="color:#008080">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">struts</span> <span style="color:#808080">PUBLIC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008080">&quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#3f7f5f">&quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">package</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example&quot;</span> <span style="color:#7f007f">namespace</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/example&quot;</span> <span style="color:#7f007f">extends</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts-default&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">action</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Action1&quot;</span> <span style="color:#7f007f">class</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;example.Action1&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -1232,9 +1234,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p><a id="refheading91766522158564"></a></p>
-<h2 id="173-contextjsp">17.3. <span style="color: #4f81bd">[Context.jsp] 视图</span></h2>
-<p>[Context.jsp] 视图如下：</p>
+<p><span id="refheading91766522158564" name="refheading91766522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="173-contextjsp">17.3. <span style="color: #4f81bd">视图 [Context.jsp]</span></h2>
+<p>视图 [Context.jsp] 如下所示：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html; charset=UTF-8&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">taglib</span> <span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;s&quot;</span> <span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/struts-tags&quot;</span> <span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1243,7 +1245,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Context.titre&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:head</span><span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">body</span> <span style="color:#7f007f">background</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">s:url</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/ressources/standard.jpg&quot;</span><span style="color:#008080">/&gt;</span><span style="font-style:italic;color:#2a00ff">&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Context.message&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;&lt;</span><span style="color:#3f7f7f">s:text</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;Context.parameters&quot;</span><span style="color:#008080">/&gt;&lt;/</span><span style="color:#3f7f7f">h3</span><span style="color:#008080">&gt;</span></span></span>
@@ -1257,10 +1259,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p><a id="refheading91768522158564"></a></p>
+<p><span id="refheading91768522158564" name="refheading91768522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="174">17.4. <span style="color: #4f81bd">测试</span></h2>
-<p>执行示例如下：</p>
-<p><img src="images/10000000000001CF00000194907BA327.png" width="327" height="285" style="width:8.641cm;height:7.541cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CF00000194907BA327.png" /></p>
+<p>一个执行示例如下：</p>
+<p><img src="images/10000000000001CF00000194907BA327.png" width="327" height="285" style="width:8.641cm;height:7.539cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CF00000194907BA327.png" /></p>
 
 
 

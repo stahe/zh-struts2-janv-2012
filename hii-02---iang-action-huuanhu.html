@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -439,10 +441,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#33-action" class="md-nav__link">
+  <a href="#33-laction" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.3. 该 Action
+        3.3. L&#x27;action
       
     </span>
   </a>
@@ -453,7 +455,7 @@
   <a href="#34-jsp" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.4. JSP 视图
+        3.4. JSP视图
       
     </span>
   </a>
@@ -567,14 +569,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -648,14 +650,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -837,14 +839,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -891,14 +893,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -982,29 +984,29 @@
 
 
 
-<p><a id="refheading99831454977699"></a></p>
-<h1 id="3-02-action">3. <span style="color: #365f91">示例 02 – 向 Action 注入参数</span></h1>
-<p><a id="refheading99851454977699"></a></p>
+<p><span id="refheading99831454977699" name="refheading99831454977699" class="odt-bookmark-anchor"></span></p>
+<h1 id="3-02-action">3. <span style="color: #365f91"><strong>示例 02 – 向 Action 注入参数</strong></span></h1>
+<p><span id="refheading99851454977699" name="refheading99851454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="31-netbeans">3.1. <span style="color: #4f81bd">NetBeans 项目</span></h2>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003B1000001BF4FC60F4E.png" width="473" height="224" style="display:inline-block; margin:4px;width:12.502cm;height:5.914cm;" class="odt-zoomable" data-zoom-src="images/10000000000003B1000001BF4FC60F4E.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003B1000001BF4FC60F4E.png" width="473" height="224" style="display:inline-block; margin:4px;width:12.502cm;height:5.914cm;" class="odt-zoomable" data-zoom-src="images/10000000000003B1000001BF4FC60F4E.png" /></td></tr></table>
 
 <ul>
   <li>在 [1,2] 中，配置文件
   </li>
-  <li>在 [3] 中，操作
+  <li>在 [3] 中，Action
   </li>
-  <li>在 [4] 中，视图
+  <li>位于 [4]，视图
   </li>
   <li>在 [5] 中，项目库
   </li>
 </ul>
 
-<p><a id="refheading99871454977699"></a></p>
+<p><span id="refheading99871454977699" name="refheading99871454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="32">3.2. <span style="color: #4f81bd">配置文件</span></h2>
-<p>[web.xml] 文件如下：</p>
+<p>文件 [web.xml] 内容如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800080">&lt;web-app</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">xmlns</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://java.sun.com/xml/ns/javaee</span><span style="color:#800080">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">     </span><span style="color:#808000">xmlns:xsi</span><span style="color:#800080">=&quot;</span><span style="color:#000080">http://www.w3.org/2001/XMLSchema-instance</span><span style="color:#800080">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-style:italic;color:#008080">     </span><span style="color:#808000">xsi:schemaLocation</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd</span><span style="color:#800080">&quot;</span></span></span>
@@ -1017,7 +1019,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/filter&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;filter-mapping&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;filter-name&gt;</span><span style="color:#000000">struts2</span><span style="color:#800080">&lt;/filter-name&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;url-pattern&gt;</span><span style="color:#000000">/*</span><span style="color:#800080">&lt;/url-pattern&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;url-pattern&gt;/*&lt;/url-pattern&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/filter-mapping&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;session-config&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;session-timeout&gt;</span></span></span>
@@ -1027,15 +1029,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/web-app&gt;</span></span>
 </code></pre></div>
 
-<p><span style="color: #800080"> </span></p>
-<p>我们已经对该文件进行过说明，此处不再赘述。只需记住，它确保所有 URL（第 15 行）都会通过 Struts 过滤器（第 10 行）。</p>
-<p>[struts.xml] 文件内容如下：</p>
+<p>我们之前已经对该文件进行过说明，此处不再赘述。只需记住，它确保所有 URL（第 15 行）都会经过 Struts 过滤器（第 10 行）处理。</p>
+<p>文件 [struts.xml] 内容如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; ?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!DOCTYPE struts PUBLIC</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;struts&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000"> </span><span style="color:#800080">&lt;package</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">default</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">namespace</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">/</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">extends</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts-default</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;default-action-ref</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">index</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
@@ -1055,74 +1056,73 @@
 </code></pre></div>
 
 <ul>
-  <li>第 7–15 行：定义 [default] 包，当在其他包中找不到操作时，将使用该包。
+  <li>第 7-15 行：定义了 [default] 包，当在其他包中找不到操作时，将使用该包。
   </li>
-  <li>第 8 行：为该包定义了一个名为 <i>index 的</i>默认操作。
+  <li>第 8 行：为名为 <i>index</i> 的该包定义了一个默认操作。
   </li>
-  <li>第 9–14 行：配置名为 <i>index</i> 的操作。请注意，它未与任何类相关联（第 9 行缺少 <i>class</i> 属性）。
+  <li>第9-14行：配置<i>名为index</i>的操作。可以看出该操作未关联任何类（第9行缺少<i>class</i>属性）。
   </li>
-  <li>第 10 行：该配置针对成功键（缺少 <i>name</i> 属性）。其类型为 <i>redirectAction</i>（<i>type</i> 属性）。此类型允许将一个动作重定向到另一个动作。在此，当客户端请求 <i>/index</i> 动作时，将被重定向到 <i>/actions/Action1</i> 动作（第 11–12 行）。
+  <li>第10行：结果<i>对应键success</i>（<i>缺少name属性</i>）。其类型<i>为redirectAction</i>（<i>type</i>属性）。 此类型允许将一个操作重定向到另一个操作。在此，当客户端请求操作 <i>/index</i> 时，将被重定向到操作 <i>/actions/Action1</i>（第 11-12 行）。
   </li>
-  <li>第 16–20 行：定义与 URL <i>/actions/Action</i>（<i>class</i>）相关联的动作包（<i>name</i>）。
+  <li>第16-20行：定义与<i>URL操作/actions/Action</i>（<i>class</i>）关联的操作包（<i>name</i>）。
   </li>
-  <li>第 17–19 行：配置 <i>/actions/Action1</i> 操作（name）。当调用此操作时，Struts 将实例化 <i>actions.Action1</i> 类（<i>class</i>），随后执行该类的 <i>execute</i> 方法。该方法必须返回<i>“success</i>”键，因为这是第 18 行中定义的唯一键。
+  <li>第 17-19 行：配置操作 <i>/actions/Action1</i>（name）。 当调用此操作时，Struts 将实例化类 <i>actions.Action1</i>（<i>class</i>），随后将执行该类中的方法 <i>execute</i>。 该方法必须返回键 <i>success</i>，因为这是第 18 行中定义的唯一键。
   </li>
-  <li>第 18 行：对于 <i>success</i> 键，将显示的视图是 JSP 页面 [vues/Action1.jsp]。
+  <li>第 18 行：对于键 success，将显示 JSP 页面 [vues/Action1.jsp]。
   </li>
 </ul>
 
-<p>最后需要注意的是，Struts 项目只能在 URL [actions/Action1] 处执行该操作。</p>
-<p><a id="refheading99891454977699"></a></p>
-<h2 id="33-action">3.3. <span style="color: #4f81bd">该 Action</span></h2>
-<p><em>Action1</em> 操作由以下类表示：</p>
+<p>最终，我们注意到该 Struts 项目仅能执行 URL 为 [actions/Action1] 的操作。</p>
+<p><span id="refheading99891454977699" name="refheading99891454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="33-laction">3.3. <span style="color: #4f81bd"><strong>L&#x27;action</strong></span></h2>
+<p>操作 <em>Action1</em> 由以下类表示：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">package</span><span style="color:#008080"> </span><span style="color:#000000">actions;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">import</span><span style="color:#008080"> </span><span style="color:#000000">com.opensymphony.xwork2.ActionSupport;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">class</span><span style="color:#008080"> </span><span style="color:#000000">Action1</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">extends</span><span style="color:#008080"> </span><span style="color:#000000">ActionSupport{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// action model</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 操作模板</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">param1=</span><span style="color:#800000">&quot;valeur1&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">param2=</span><span style="color:#800000">&quot;valeur2&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">execute(){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">SUCCESS;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// getters and setters</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 获取器和设置器</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getParam1()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">param1;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">void</span><span style="color:#008080"> </span><span style="color:#000000">setParam1(String</span><span style="color:#008080"> </span><span style="color:#000000">param1)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">this</span><span style="color:#000000">.param1</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">param1;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getParam2()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">param2;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">void</span><span style="color:#008080"> </span><span style="color:#000000">setParam2(String</span><span style="color:#008080"> </span><span style="color:#000000">param2)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">this</span><span style="color:#000000">.param2</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">param2;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
 <ul>
-  <li>第 8-9 行：两个可通过 get/set 方法访问的字段（第 18-32 行）
+  <li>第 8-9 行：两个可通过 get/set 访问的字段（第 18-32 行）
   </li>
-  <li><i>第</i> 12–14<i> 行</i>：<i>execute</i> 方法如预期返回了该键。除此之外，它不执行任何其他操作。
+  <li>第 12-14 行：方法 <i>execute</i> 如预期般返回键 <i>success</i>。除此之外，它不执行任何其他操作。
   </li>
 </ul>
 
-<p><a id="refheading99911454977699"></a></p>
-<h2 id="34-jsp">3.4. <span style="color: #4f81bd">JSP 视图</span></h2>
-<p><em>Action1.jsp</em> 视图如下：</p>
+<p><span id="refheading99911454977699" name="refheading99911454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="34-jsp">3.4. <span style="color: #4f81bd">JSP视图</span></h2>
+<p>视图 <em>Action1.jsp</em> 如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span><span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">taglib</span> <span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;s&quot;</span> <span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/struts-tags&quot;</span> <span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1140,14 +1140,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>该视图在执行 <em>[Action1].execute</em> 方法后显示。它显示了 [Action1] 类中 <em>param1</em>（第 11 行）和 <em>param2</em>（第 19 行）字段的值。</p>
-<p><a id="refheading99931454977699"></a></p>
+<p>该视图在执行 <em>[Action1].execute</em> 方法后显示。 它显示了类 [Action1] 中字段 <em>param1</em>（第 11 行）和 <em>param2</em>（第 19 行）的值。</p>
+<p><span id="refheading99931454977699" name="refheading99931454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="35">3.5. <span style="color: #4f81bd">测试</span></h2>
-<p>让我们运行 [example-02] 项目：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003860000018484D84349.png" width="451" height="194" style="display:inline-block; margin:4px;width:11.933cm;height:5.133cm;" class="odt-zoomable" data-zoom-src="images/10000000000003860000018484D84349.png" /></td></tr></table>
+<p>执行项目 [exemple-02]：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003860000018484D84349.png" width="451" height="194" style="display:inline-block; margin:4px;width:11.933cm;height:5.133cm;" class="odt-zoomable" data-zoom-src="images/10000000000003860000018484D84349.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，即请求的 URL。请注意，最初请求的 URL 是 [/example-02]，没有指定操作。随后使用了 [web.xml] 和 [struts.xml] 文件。我们看到 [web.xml] 文件将所有请求的处理委托给了 Struts 2。随后使用了 [struts.xml] 文件：
+  <li>在 [1] 中，即请求的 URL。需注意，最初请求的 URL 是 [/exemple-02]，且未指定操作。随后调用了文件 [web.xml] 和 [struts.xml]。 我们发现文件 [web.xml] 将所有请求的处理交由 Struts 2 负责。随后利用了文件 [struts.xml]：
   </li>
 </ul>
 
@@ -1170,8 +1170,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/struts&gt;</span></span>
 </code></pre></div>
 
-<p>第 2–10 行中的默认包处理了未包含动作的 URL [/example-02]。由于 URL 中没有动作，根据第 3 行（默认动作）的规定，该动作被设<em>为“index”</em>。第 4–8 行导致 Struts 向客户端返回重定向 URL [/example-02/actions/Action1]，如 [1] 所示。</p>
-<p>随后，根据第12至14行的配置，执行了[Action1]操作。其execute方法被调用。我们看到它返回了<em>成功</em>代码。由于[struts.xml]文件的第13行配置，页面[/views/Action1.jsp]被返回给浏览器：</p>
+<p>没有指定操作的 URL [/exemple-02] 由第 2-10 行中的 <em>default</em> 包处理。由于 URL 中未指定操作，根据第 3 行 （默认操作）。第4-8行导致Struts向客户端返回了一个重定向URL [/exemple-02/actions/Action1]，如[1]所示。</p>
+<p>随后，[Action1] 动作按第 12-14 行配置执行。其方法 <em>execute</em> 被调用。 我们看到它返回了代码 <em>success</em>。[struts.xml] 的第 13 行导致页面 [/vues/Action1.jsp] 被返回给浏览器：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">...</span><span style="color:#008080"></span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
@@ -1187,62 +1187,61 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>第 9 行和第 10 行显示了来自 [Action1] 的 <em>param1</em> 和 <em>param2</em> 字段的值。如图 [2] 所示。</p>
-<p>让我们请求另一个 URL：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000034C000001185B560D39.png" width="422" height="140" style="display:inline-block; margin:4px;width:11.165cm;height:3.704cm;" class="odt-zoomable" data-zoom-src="images/100000000000034C000001185B560D39.png" /></td></tr></table>
+<p>第 9 行和第 10 行显示了 [Action1] 中 <em>param1</em> 和 <em>param2</em> 字段的值。这就是 [2] 所显示的内容。</p>
+<p>让我们请求另一个URL：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000034C000001185B560D39.png" width="422" height="140" style="display:inline-block; margin:4px;width:11.165cm;height:3.704cm;" class="odt-zoomable" data-zoom-src="images/100000000000034C000001185B560D39.png" /></td></tr></table>
 
-<p>在[1]中，使用参数 <em>param1</em> 和 <em>param2</em> 请求了 [Action1] 操作。让我们回到 Struts 操作的执行流程：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002AA000000F511158BE2.png" width="341" height="122" style="display:inline-block; margin:4px;width:9.022cm;height:3.24cm;" class="odt-zoomable" data-zoom-src="images/10000000000002AA000000F511158BE2.png" /></td></tr></table>
+<p>在 [1] 中，通过 [Action1] 动作调用了 <em>param1</em> 和 <em>param2</em> 参数。让我们回到 Struts 动作的执行流程图：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002AA000000F511158BE2.png" width="341" height="123" style="display:inline-block; margin:4px;width:9.022cm;height:3.242cm;" class="odt-zoomable" data-zoom-src="images/10000000000002AA000000F511158BE2.png" /></td></tr></table>
 
-<p>[FilterDispatcher] 控制器执行该动作的 <em>execute</em> 方法。执行流程会经过一系列拦截器。其中一个拦截器处理参数字符串<a id="parametres-get"></a> <em>param1=something&amp;param2=somethingelse</em>。随后，它调用 <em>Action1</em> 动作的 <em>setParam1</em> 和 <em>setParam2</em> 方法：</p>
+<p>控制器 [FilterDispatcher] 会调用该操作的 <em>execute</em> 方法。执行流会经过拦截器。 其中一个拦截器处理参数字符串<span id="parametres-get" name="parametres-get" class="odt-bookmark-anchor"></span> <em>param1=qqchose&amp;param2=autrechose</em>。随后，它调用操作Action1中的方法setParam1和setParam2：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">package</span><span style="color:#008080"> </span><span style="color:#000000">actions;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">import</span><span style="color:#008080"> </span><span style="color:#000000">com.opensymphony.xwork2.ActionSupport;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">class</span><span style="color:#008080"> </span><span style="color:#000000">Action1</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">extends</span><span style="color:#008080"> </span><span style="color:#000000">ActionSupport{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// action model</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 操作模板</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">param1=</span><span style="color:#800000">&quot;valeur1&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">private</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">param2=</span><span style="color:#800000">&quot;valeur2&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">@Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">execute(){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">SUCCESS;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// getters and setters</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 获取器和设置器</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getParam1()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">param1;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">void</span><span style="color:#008080"> </span><span style="color:#000000">setParam1(String</span><span style="color:#008080"> </span><span style="color:#000000">param1)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">this</span><span style="color:#000000">.param1</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">param1;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="color:#000000">String</span><span style="color:#008080"> </span><span style="color:#000000">getParam2()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">param2;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">public</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">void</span><span style="color:#008080"> </span><span style="color:#000000">setParam2(String</span><span style="color:#008080"> </span><span style="color:#000000">param2)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">this</span><span style="color:#000000">.param2</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">param2;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><span style="color: #000000"> </span></p>
-<p><em>params</em> 拦截器会执行以下方法：</p>
+<p>拦截器 <em>params</em> 执行以下方法：</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>[Action1].setParam1(&quot;qqchose&quot;) ;
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>[Action1].setParam2(&quot;autrechose&quot;) ;
 </code></pre></div>
-<p>因此，这些参数必须存在。请注意：要从 HTTP 请求中获取参数，被调用的 Struts 动作必须包含与参数同名的字段以及相应的 get/set 方法。</p>
-<p>当 [Action1] 的 <em>execute</em> 方法运行时，<em>param1</em> 和 <em>param2</em> 字段已由 <em>params</em> 拦截器初始化<em>：</em></p>
+<p>因此这些方法必须存在。需注意以下要点：要从 Http 请求中获取 <em>parami</em> 参数，被调用的 Struts 操作必须包含与参数同名的字段，并具备相应的 get / set 方法。</p>
+<p>当 [Action1] 的 <em>execute</em> 方法执行时<em>，param1</em> 和 <em>param2</em> 字段已被 <em>params</em> 拦截器初始化<em>：</em></p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>param1=&quot;qqchose&quot;
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>param2=&quot;autrechose&quot;
 </code></pre></div>
-<p><em>execute</em> 方法返回成功键，并显示 [Action1.jsp] 页面，其中 <em>param1</em> 和 <em>param2</em> 已更新为新值 [2]。</p>
+<p><em>方法</em> <em>execute</em> 返回键 success，页面 [Action1.jsp]显示，其中 <em>param1</em>、<em>param2</em> 和 [2] 采用了新值。</p>
 
 
 

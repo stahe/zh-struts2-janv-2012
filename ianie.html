@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -363,10 +365,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#11-struts-2-web" class="md-nav__link">
+  <a href="#11-struts-2web" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.1. Struts 2 在 Web 应用程序中的作用
+        1.1. Struts 2在Web应用中的定位
       
     </span>
   </a>
@@ -377,7 +379,7 @@
   <a href="#12-struts-2-mvc" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.2. Struts 2 MVC 开发模型
+        1.2. Struts 2 的 MVC 开发模型
       
     </span>
   </a>
@@ -388,19 +390,19 @@
   <a href="#13" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.3. 所使用的工具
+        1.3. 使用的工具
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1.3. 所使用的工具">
+    <nav class="md-nav" aria-label="1.3. 使用的工具">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#131-netbeans-ide" class="md-nav__link">
+  <a href="#131-ide-netbeans" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1.3.1. NetBeans IDE
+        1.3.1. IDE NetBeans
       
     </span>
   </a>
@@ -584,14 +586,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -665,14 +667,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -854,14 +856,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -908,14 +910,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -999,54 +1001,68 @@
 
 
 
-<p><a id="refheading1882601168461456"></a></p>
+<p><span id="refheading1882601168461456" name="refheading1882601168461456" class="odt-bookmark-anchor"></span></p>
 <h1 id="1">1. <span style="color: #365f91">简介</span></h1>
-<p>该文档的PDF版本可在此处获取 |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQCjPfDztlUvRafoyE4QfHxjAQUa6re3760lt3Rl-efFmaQ?e=z8Lfzz">HERE</a>|。</p>
-<p>文档中的示例可在此处查看 |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCK8uXeRK2lQKIuSyyRSvDkAfg6UXI793TJqSOkpq0qRVM?e=FQUA3A">此处</a>|。</p>
-<p>本文旨在通过实例介绍 Struts 2 的核心概念。Struts 2 是一个 Web 框架，它提供：</p>
+<p>该文档的PDF版本可在此处获取 |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQCjPfDztlUvRafoyE4QfHxjAQUa6re3760lt3Rl-efFmaQ?e=RqlVzphttps://1drv.ms/b/c/f53a919f43d27eb5/IQCjPfDztlUvRafoyE4QfHxjAQUa6re3760lt3Rl-efFmaQ?e=RqlVzp">HERE</a>|。</p>
+<p>文档中的示例可通过 |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCK8uXeRK2lQKIuSyyRSvDkAfg6UXI793TJqSOkpq0qRVM?e=sqphpw">HERE</a>| 获取。</p>
+<p>本文旨在通过实例介绍 Struts 2 的重要概念。Struts 2 是一个 Web 框架，它提供：</p>
 <ul>
-<li>以 JAR 文件形式提供的多个库</li>
-<li>一个开发框架：Struts 2 影响 Web 应用程序的开发方式。</li>
+  <li>若干以 JAR 形式提供的库
+  </li>
+  <li>一个开发框架：Struts 2 影响着 Web 应用程序的开发方式。
+  </li>
 </ul>
-<p>理解这些示例的先决条件如下：</p>
+
+<p>理解这些示例所需的先决条件如下：</p>
 <ul>
-<li>Java 语言的基础知识</li>
-<li>具备 Web 开发的基础知识，特别是 HTML。</li>
+  <li>Java语言的基础知识
+  </li>
+  <li>Web开发的基础知识，特别是HTML语言。
+  </li>
 </ul>
-<p>满足这些先决条件所需的所有资源均可在网站 [<a href="https://developpez.com/"><u><span style="color: #0563c1">https://developpez.com</span></u></a>] 上找到。其中部分资源由我编写，可在网站 [<a href="https://stahe.github.io/"><u><span style="color: #0563c1">https://stahe.github.io</span></u></a>] 上查阅。</p>
-<p>本文档中的示例可通过网址 [<a href="https://stahe.github.io/zh-struts2-janv-2012/"><u><span style="color: #0563c1">https://stahe.github.io/zh-struts2-janv-2012/</span></u></a>] 获取。</p>
-<p>若需进一步了解 Struts 2，可参考以下资料：</p>
+
+<p>在 [http://developpez.com] 网站上可以找到满足这些先决条件所需的所有资源。其中部分资源由我编写，可在 [<a href="https://stahe.github.io/">https://stahe.github.io</a>] 网站上找到。</p>
+<p>本文档中的示例可通过网址 |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQCK8uXeRK2lQKIuSyyRSvDkAfg6UXI793TJqSOkpq0qRVM?e=sqphpw">HERE</a>| 获取。</p>
+<p>若需深入了解 Struts 2，可参考以下资料：</p>
 <ul>
-<li><strong>[ref1]</strong>：Struts 2 文档，可在 Struts 网站上获取</li>
-<li><strong>[ref2]</strong>：Donald Brown、Chad Michael Davis 和 Scott Stanlick 合著、Manning 出版社出版的《Struts 2 in Action》一书。这本书特别具有指导意义。</li>
+  <li><b>[ref1]</b>：Struts 2 官网上的官方文档
+  </li>
+  <li><b>[ref2]</b>：由 Donald Brown、Chad Michael Davis 和 Scott Stanlick 合著、Manning 出版社出版的《Struts 2 in Action》一书。该书具有极强的教学价值。
+  </li>
 </ul>
-<p>我们将不时引用[<strong>ref2]</strong>，以便读者知晓可通过该书对相关主题进行更深入的探索。</p>
-<p>本文件在编写时已考虑到读者可能无法随时使用计算机阅读的情况，因此我们加入了大量屏幕截图。</p>
-<p><a id="refheading99511454977699"></a></p>
-<h2 id="11-struts-2-web">1.1. <span style="color: #4f81bd">Struts 2 在 Web 应用程序中的作用</span></h2>
-<p>首先，让我们明确 Struts 2 在 Web 应用程序开发中的定位。通常情况下，Web 应用程序会基于如下所示的多层架构构建：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005120000010F52DA01EA.png" width="649" height="135" style="display:inline-block; margin:4px;width:17.171cm;height:3.584cm;" class="odt-zoomable" data-zoom-src="images/10000000000005120000010F52DA01EA.png" /></td></tr></table>
+
+<p>我们有时会引用 [ref2]，以提示读者可通过该书深入了解相关领域。</p>
+<p>本文的编写方式使得读者即使没有电脑在手也能阅读。因此，文中提供了大量屏幕截图。</p>
+<p><span id="refheading99511454977699" name="refheading99511454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="11-struts-2web">1.1. <span style="color: #4f81bd">Struts 2在Web应用中的定位</span></h2>
+<p>首先，让我们明确 Struts 2 在 Web 应用程序开发中的定位。通常，这类应用程序会基于如下所示的多层架构构建：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005120000010F52DA01EA.png" width="649" height="136" style="display:inline-block; margin:4px;width:17.171cm;height:3.586cm;" class="odt-zoomable" data-zoom-src="images/10000000000005120000010F52DA01EA.png" /></td></tr></table>
 
 <ul>
-<li>[<strong>Web</strong>] 层是与 Web 应用程序用户直接交互的层。用户通过浏览器显示的网页与 Web 应用程序进行交互。<strong>Struts 2 仅位于这一层，且仅限于这一层</strong>。</li>
-<li>[<strong>业务</strong>]层实现应用程序的业务逻辑，例如计算工资或发票。该层通过[Web]层获取用户数据，并通过[DAO]层获取DBMS数据。</li>
-<li>[<strong>DAO</strong>]（数据访问对象）层、[<strong>JPA</strong>]（Java持久化API）层以及JDBC驱动程序共同管理对DBMS数据的访问。[JPA]层充当ORM（对象关系映射器），在[DAO]层处理的对象与关系型数据库中的数据行和列之间起到桥梁作用。</li>
-<li>这些层的集成可通过 Spring 容器或 EJB3（企业级 JavaBeans）实现。</li>
+  <li>[web]层是与Web应用程序用户直接交互的层。用户通过浏览器显示的网页与Web应用程序进行交互。<b>Struts 2就位于这一层，且仅位于这一层</b>。
+  </li>
+  <li>[metier]层实现应用程序的管理规则，例如工资计算或发票生成。该层通过[web]层使用来自用户的数据，并通过[dao]层使用来自数据库管理系统（DBMS）的数据。
+  </li>
+  <li>[dao]层（数据访问对象）、[jpa]层（Java持久化API）以及JDBC驱动程序负责管理对DBMS数据的访问。 [jpa]层充当ORM（对象关系映射器）。它在[dao]层操作的对象与关系型数据库数据的行和列之间架起桥梁。
+  </li>
+  <li>各层的集成可通过 Spring 容器或 EJB3（企业级 Java Bean）实现。
+  </li>
 </ul>
-<p>下面提供的示例大多仅使用单一层，即 [Web] 层：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001CB000000DC8F508E6B.png" width="230" height="110" style="display:inline-block; margin:4px;width:6.073cm;height:2.91cm;" class="odt-zoomable" data-zoom-src="images/10000000000001CB000000DC8F508E6B.png" /></td></tr></table>
+
+<p>下文中给出的多数示例仅使用一个层，即 [web] 层：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001CB000000DC8F508E6B.png" width="230" height="110" style="display:inline-block; margin:4px;width:6.073cm;height:2.91cm;" class="odt-zoomable" data-zoom-src="images/10000000000001CB000000DC8F508E6B.png" /></td></tr></table>
 
 <p>不过，本文最后将介绍如何构建一个多层Web应用程序：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000050900000109E756FF33.png" width="645" height="133" style="display:inline-block; margin:4px;width:17.053cm;height:3.507cm;" class="odt-zoomable" data-zoom-src="images/100000000000050900000109E756FF33.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000050900000109E756FF33.png" width="645" height="133" style="display:inline-block; margin:4px;width:17.053cm;height:3.507cm;" class="odt-zoomable" data-zoom-src="images/100000000000050900000109E756FF33.png" /></td></tr></table>
 
-<p>[业务]、[DAO] 和 [JPA/Hibernate] 层将以 JAR 归档的形式提供给我们，因此，我们只需构建 [Web] 层即可。</p>
-<p><a id="refheading99531454977699"></a></p>
-<h2 id="12-struts-2-mvc">1.2. <span style="color: #4f81bd"><strong>Struts 2 MVC 开发模型</strong></span></h2>
-<p>Struts 2 通过以下方式实现了 MVC（模型–视图–控制器）架构模式：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000046D0000016F5978A320.png" width="567" height="184" style="display:inline-block; margin:4px;width:14.99cm;height:4.856cm;" class="odt-zoomable" data-zoom-src="images/100000000000046D0000016F5978A320.png" /></td></tr></table>
+<p>[metier]、[dao]、[jpa/hibernate]这几层将以 jar 压缩包的形式提供给我们，因此我们只需构建 [web] 这一层。</p>
+<p><span id="refheading99531454977699" name="refheading99531454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="12-struts-2-mvc">1.2. <span style="color: #4f81bd"><strong>Struts 2 的 MVC 开发模型</strong></span></h2>
+<p>Struts 2 通过以下方式实现了所谓的 MVC 架构模式（模型 – 视图 – 控制器）：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000046D0000016F5978A320.png" width="567" height="184" style="display:inline-block; margin:4px;width:14.99cm;height:4.856cm;" class="odt-zoomable" data-zoom-src="images/100000000000046D0000016F5978A320.png" /></td></tr></table>
 
 <p>客户端请求的处理流程如下：</p>
-<p>请求的 URL 采用 <em>http://machine:port/contexte/rep1/rep2/.../Action</em> 的形式<em>。</em>路径 [<em>/rep1/rep2/.../Action</em>] 必须与 Struts 2 配置文件中定义的操作相对应；否则，该请求将被拒绝。操作在 XML 文件中按以下格式定义：</p>
+<p>请求的 URL 格式为 http://machine:port/contexte/rep1/rep2/.../Action.路径 [/rep1/rep2/.../Action] 必须与 Struts 2 配置文件中定义的某个操作（action）相对应，否则将被拒绝。操作在 XML 文件中以如下形式定义：</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>
@@ -1059,40 +1075,39 @@
 <a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="s">    &lt;/action&gt;</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="s">&lt;/package&gt;</span>
 </code></pre></div></td></tr></table></div>
-<p>在前面的示例中，假设请求了 URL [<em>http://machine:port/contexte/actions/Action1]</em>。随后将执行以下步骤：</p>
+<p>以上例为例，假设请求的 URL 为 [ http://machine:port/contexte/actions/Action1]。此时将执行以下步骤：</p>
 <ol>
-<li><strong>请求</strong> - 浏览器客户端向控制器 [<strong>FilterDispatcher</strong>] 发起请求。控制器负责处理所有客户端请求，它是应用程序的入口点，即 MVC 架构中的 <strong>C</strong>。</li>
-</ol>
-<ol start="2">
+  <li><b>请求 </b>- 浏览器客户端向控制器 [FilterDispatcher] 发起请求。该控制器处理所有客户端请求，是应用程序的入口点，即 MVC 中的 <b>C</b>。
+  </li>
   <li>处理
   </li>
 </ol>
 <ul>
-  <li><b>C</b> 控制器查询其配置文件，发现 <i>actions/Action1</i> 操作存在。<i>命名空间</i>（第 1 行）与操作名称（第 2 行的 <i>name</i> 属性）拼接后，定义了 <i>actions/Action1</i> 操作。
+  <li>控制器 <b>C</b> 查询其配置文件，发现存在操作 <i>actions/Action1</i>。 <i>namespace</i>（第 1 行）与操作名称（第 2 行的 <i>name</i> 属性）拼接后，定义了操作 <i>actions/Action1</i>。
   </li>
-  <li>C控制器实例化[2a]一个类型为[<i>actions.Action1</i>]的类（第2行的class属性）。该类的名称和包名可以是任意值。
+  <li>控制器 <b>C</b> 实例化了 [2a]，这是一个类型为 [actions.Action1] 的类（第 2 行的 <i>class</i> 属性）。该类的名称和包名可以是任意值。
   </li>
-  <li>如果请求的 URL 包含 [<i>param1=val1&amp;param2=val2&amp;...</i>] 形式的参数，则控制器 <b>C</b> 会按以下方式将这些参数赋值给 [<i>actions.Action1</i>] 类：
+  <li>如果请求的 URL 附带了 [param1=val1&amp;param2=val2&amp;...] 类型的参数，则 <b>C</b> 控制器将这些参数分配给 [actions.Action1] 类，方式如下：
   </li>
 </ul>
 
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>[actions.Action1].setParami(valeuri) ;
 </code></pre></div>
-<p>因此，[<em>actions.Action1</em>] 类必须为每个预期的 <em>parami</em> 参数都提供相应的 <em>setParami</em> 方法。</p>
+<p>因此，类 [actions.Action1] 必须针对每个预期的参数 <em>parami</em> 都提供相应的 <em>setParami</em> 方法。</p>
 <ul>
-  <li>控制器 <b>C</b> 调用 [<i>actions.Action1</i>] 类中签名 [<i>String execute()</i>] 的方法来执行操作。该方法随后可以利用类已获取的 <i>parami</i> 参数。在处理用户请求时，它可能需要 [business] 层 [2b]。一旦处理了客户端的请求，它就可以生成各种响应。一个经典的例子是：
+  <li>控制器 <b>C</b> 请求类 [actions.Action1] 中的签名方法 [String execute()] 执行。该方法随后可以利用该类已获取的参数 <i>parami</i>。 在处理用户请求时，它可能需要 [metier] 和 [2b] 层。一旦处理完客户端的请求，该方法可以调用各种响应。一个典型的例子是：
   </li>
-  <li>若请求无法正确处理，则返回错误页面
+  <li>如果请求无法正确处理，则显示错误页面
   </li>
   <li>否则返回确认页面
   </li>
 </ul>
 
-<p><em><code>execute</code></em> 方法会向 <strong>C</strong> 控制器返回一个字符串类型的结果，<strong>称为导航键</strong>。在上例中，<code>[*actions.Action1*].*execute</code><em> 可以生成两个导航键：“page1”（第 3 行）</em>和<em>“page2”（第 4 行）。 [</em>actions.Action1<em>].</em>execute<em> 方法还会更新 </em><em>M</em>* 模型 [2c]，该模型将被用于响应用户请求时发送的 JSP 页面。该模型可能包含以下元素：</p>
+<p>方法 <em>execute</em> 向控制器 <strong>C</strong> 返回一个字符串类型的结果，称为<strong>导航键</strong>。在上例中，即 [actions.Action1]。<em>execute</em> 可能生成两个导航键：“page1”（第 3 行）和“page2”（第 4 行）。方法 [actions.Action1]<em>execute</em> 方法还将更新模板 <strong>M</strong> [2c]，该模板将由页面 JSP 使用，并作为响应发送给用户。该模板可能包含以下元素：</p>
 <ul>
-  <li>已实例化的 [<i>actions.Action1</i>] 类
+  <li>在用户会话中实例化的 [actions.Action1] 类
   </li>
-  <li>用户的会话
+  <li>用户会话
   </li>
   <li>应用程序作用域数据
   </li>
@@ -1100,85 +1115,85 @@
   </li>
 </ul>
 <ol>
-  <li><b>响应 </b>- <b>C</b> 控制器会指示与导航键对应的 JSP 页面进行显示 [3]。这就是视图，即 MVC 中的<b> V</b>。JSP 页面使用 <b>M</b> 模型来初始化其必须发送给客户端的响应中的动态部分。
+  <li><b>响应</b>——控制器 <b>C</b> 请求显示与导航键对应的页面 JSP [3]。这是视图，即 MVC 中的 <b>V</b>。 页面 JSP 使用 <b>M</b> 模型来初始化其需发送给客户端的响应中的动态部分。
   </li>
 </ol>
 
-<p>现在，让我们澄清 MVC Web 架构与分层架构之间的关系。实际上，这是两个不同的概念，有时会被混淆。让我们以一个单层的 Struts 2 Web 应用程序为例：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003E70000016B4696B1A1.png" width="500" height="182" style="display:inline-block; margin:4px;width:13.217cm;height:4.803cm;" class="odt-zoomable" data-zoom-src="images/10000000000003E70000016B4696B1A1.png" /></td></tr></table>
+<p>现在，让我们明确 MVC 网页架构与分层架构之间的关系。实际上，这是两个不同的概念，有时会被混淆。以一个单层的 Struts 2 Web 应用程序为例：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003E70000016B4696B1A1.png" width="500" height="182" style="display:inline-block; margin:4px;width:13.217cm;height:4.803cm;" class="odt-zoomable" data-zoom-src="images/10000000000003E70000016B4696B1A1.png" /></td></tr></table>
 
-<p>如果我们使用 Struts 2 实现 [Web] 层，确实会形成 MVC Web 架构，但并非多层架构。在此情况下，[Web] 层将处理所有内容：呈现、业务逻辑和数据访问。在 Struts 2 中，执行这些工作的正是 [Action] 类。</p>
-<p>现在，让我们考虑一种多层Web架构：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000048C0000010A4681095B.png" width="582" height="133" style="display:inline-block; margin:4px;width:15.399cm;height:3.519cm;" class="odt-zoomable" data-zoom-src="images/100000000000048C0000010A4681095B.png" /></td></tr></table>
+<p>如果我们使用 Struts 2 实现 [web] 层，虽然确实形成了 MVC 架构，但这并非多层架构。 在此，[web]层将包揽一切：展示、业务逻辑、数据访问。而在Struts 2中，这些工作将由[Action]类型的类来完成。</p>
+<p>现在，让我们来看一个多层Web架构：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000048C0000010A4681095B.png" width="582" height="133" style="display:inline-block; margin:4px;width:15.399cm;height:3.519cm;" class="odt-zoomable" data-zoom-src="images/100000000000048C0000010A4681095B.png" /></td></tr></table>
 
-<p>Web 层可以在不使用框架且不遵循 MVC 模型的情况下实现。这样我们就得到了一个多层架构，但 Web 层并未实现 MVC 模型。</p>
-<p>在MVC中，我们曾提到M模型即V视图所呈现的数据集。有时（通常），MVC中对M模型还有另一种定义：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004C700000109249566B9.png" width="612" height="133" style="display:inline-block; margin:4px;width:16.18cm;height:3.507cm;" class="odt-zoomable" data-zoom-src="images/10000000000004C700000109249566B9.png" /></td></tr></table>
+<p>[web]层可以在不使用框架且不遵循MVC模型的情况下实现。这样虽然确实形成了一个多层架构，但Web层并未实现MVC模型。</p>
+<p>在 MVC 中，我们提到模型 M 即视图 V 的模型，即 c.a.d，即视图 V 所显示的所有数据。有时（通常），会给出 MVC 模型 M 的另一种定义：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004C700000109249566B9.png" width="612" height="133" style="display:inline-block; margin:4px;width:16.18cm;height:3.507cm;" class="odt-zoomable" data-zoom-src="images/10000000000004C700000109249566B9.png" /></td></tr></table>
 
-<p>许多作者认为，位于[Web]层右侧的部分构成了MVC中的M模型。为避免歧义，我们可以将：</p>
+<p>许多作者认为，位于 [web] 层右侧的部分构成了 MVC 的 M 模型。为避免歧义，我们可以这样表述：</p>
 <ul>
-  <li>当指代[呈现]层右侧的所有内容时，称之为领域模型
+  <li>域模型（指 [présentation] 层右侧的所有内容）
   </li>
-  <li>当指代视图 V 所显示的数据时，称之为视图模型
+  <li>指视图V所显示的数据时，称为视图模型
   </li>
 </ul>
 
 <p>下文中，“M模型”一词将专指视图V的模型。</p>
-<p><a id="refheading99551454977699"></a></p>
-<h2 id="13">1.3. <span style="color: #4f81bd">所使用的工具</span></h2>
-<p>接下来，我们将使用（2011年12月）</p>
+<p><span id="refheading99551454977699" name="refheading99551454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="13">1.3. <span style="color: #4f81bd">使用的工具</span></h2>
+<p>下文将使用（2011年12月）</p>
 <ul>
-  <li>NetBeans 7.01 集成开发环境（IDE），可从 [<a href="http://www.netbeans.org/"><u><span style="color: #0563c1">http://www.netbeans.org</span></u></a>] 获取
+  <li>NetBeans 7.01（可通过网址 [http://www.netbeans.org] 获取）
   </li>
-  <li>适用于 NetBeans 7.01 的 Struts 2 插件，可从 [http://plugins.netbeans.org/plugin/39218] 获取
+  <li>适用于 NetBeans 7.01 的 Struts 2 插件，可通过以下网址获取：[http://plugins.netbeans.org/plugin/39218]
   </li>
-  <li>Struts 2 2.2.3 版本，可从 [<a href="http://struts.apache.org/"><u><span style="color: #0563c1">http://struts.apache.org/</span></u></a>] 获取
+  <li>Struts 2 2.2.3 版本，可从网址 [http://struts.apache.org/] 获取
   </li>
 </ul>
 
-<p>请注意，仅需 [<a href="http://struts.apache.org/"><u><span style="color: #0563c1">http://struts.apache.org/</span></u></a>] 提供的 Struts 2 库即可开发后续示例。NetBeans 可以替换为其他 IDE（如 Eclipse、JDeveloper、IntelliJ 等），而 Struts 2 插件仅是为了方便开发者，并非必需。</p>
-<p><a id="refheading99571454977699"></a></p>
-<h3 id="131-netbeans-ide">1.3.1. <span style="color: #4f81bd">NetBeans IDE</span></h3>
-<p>在 NetBeans 下载页面，我们选择 Java EE 版本：</p>
-<p><img src="images/100000000000037E00000173C0A73F40.png" width="626" height="260" style="width:16.559cm;height:6.872cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000037E00000173C0A73F40.png" /></p>
-<p><a id="refheading99591454977699"></a></p>
+<p>请注意，仅需从链接 [http://struts.apache.org/] 获取的 Struts 2 库，即可开发后续示例。 NetBeans 可以替换为其他开发环境（如 Eclipse、JDeveloper、IntelliJ 等），而 Struts 2 插件仅用于简化开发工作，并非必需。</p>
+<p><span id="refheading99571454977699" name="refheading99571454977699" class="odt-bookmark-anchor"></span></p>
+<h3 id="131-ide-netbeans">1.3.1. <span style="color: #4f81bd">IDE NetBeans</span></h3>
+<p>在 NetBeans 下载页面上，我们选择 Java 版本：</p>
+<p><img src="images/100000000000037E00000173C0A73F40.png" width="626" height="260" style="width:16.559cm;height:6.87cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000037E00000173C0A73F40.png" /></p>
+<p><span id="refheading99591454977699" name="refheading99591454977699" class="odt-bookmark-anchor"></span></p>
 <h3 id="132-struts-2">1.3.2. <span style="color: #4f81bd">Struts 2 插件</span></h3>
-<p>根据 NetBeans 的不同版本，该插件并非一直可用。截至 2011 年 12 月，可通过 URL [<a href="http://plugins.netbeans.org/plugin/39218"><u><span style="color: #0563c1">http://plugins.netbeans.org</span></u></a>] 获取。该 URL 列出了适用于 NetBeans 的各种插件。您可以筛选搜索结果。在 [1] 中，我们搜索名称中包含“struts”一词的插件。</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000042C000001632EB5D944.png" width="534" height="177" style="display:inline-block; margin:4px;width:14.129cm;height:4.695cm;" class="odt-zoomable" data-zoom-src="images/100000000000042C000001632EB5D944.png" /></td></tr></table>
+<p>根据 NetBeans 的不同版本，该插件并非一直可用。2011 年 12 月，可在 [http://plugins.netbeans.org] 该网址找到它。该网址列出了 NetBeans 可用的各种插件，用户可以筛选所需内容。 在 [1] 中，我们查询名称中包含“struts”一词的插件。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000042C000001632EB5D944.png" width="534" height="178" style="display:inline-block; margin:4px;width:14.129cm;height:4.697cm;" class="odt-zoomable" data-zoom-src="images/100000000000042C000001632EB5D944.png" /></td></tr></table>
 
 <ul>
-  <li>请点击链接 [2]
+  <li>点击链接 [2]
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000520000003DEAEE6F124.png" width="656" height="495" style="display:inline-block; margin:4px;width:17.357cm;height:13.097cm;" class="odt-zoomable" data-zoom-src="images/1000000000000520000003DEAEE6F124.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000520000003DEAEE6F124.png" width="656" height="495" style="display:inline-block; margin:4px;width:17.357cm;height:13.097cm;" class="odt-zoomable" data-zoom-src="images/1000000000000520000003DEAEE6F124.png" /></td></tr></table>
 
-<p>下载插件并解压 [2]。要将其集成到 NetBeans 中，请按以下步骤操作：</p>
+<p>下载插件并解压 [2]。要将其集成到 NetBeans 中，可按以下步骤操作：</p>
 <ul>
   <li>启动 NetBeans
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000051E000001D69B7E53DF.png" width="655" height="235" style="display:inline-block; margin:4px;width:17.33cm;height:6.218cm;" class="odt-zoomable" data-zoom-src="images/100000000000051E000001D69B7E53DF.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000051E000001D69B7E53DF.png" width="655" height="235" style="display:inline-block; margin:4px;width:17.33cm;height:6.218cm;" class="odt-zoomable" data-zoom-src="images/100000000000051E000001D69B7E53DF.png" /></td></tr></table>
 
 <ul>
   <li>在 [1] 中，选择“工具/插件”菜单
   </li>
-  <li>在 [2] 选项卡中，点击 [3] 按钮
+  <li>在“[2]”选项卡中，点击“[3]”按钮
   </li>
-  <li>在 [4] 中，选择已下载插件的 <i>.nbm</i> 文件。此处，我们选择 Struts 2.2.3 库，而非 Struts 2.0.14 的库
+  <li>在 [4] 中，选择已下载插件的 <i>.nbm</i> 文件。此处，我们选择 Struts 2.2.3 版本的库，而非 Struts 2.0.14 版本
   </li>
   <li>返回 [2] 选项卡，点击 [5] 按钮安装所选插件。
   </li>
 </ul>
 
 <p>安装插件通常需要重启 NetBeans。</p>
-<p><a id="refheading99611454977699"></a></p>
+<p><span id="refheading99611454977699" name="refheading99611454977699" class="odt-bookmark-anchor"></span></p>
 <h3 id="133-struts-2">1.3.3. <span style="color: #4f81bd">Struts 2 库</span></h3>
-<p>如果您已下载了适用于 NetBeans 的 Struts 2 插件，则已拥有 Struts 的主要库，但并非全部。后续操作中，我们将需要 Struts 2 网站 [<a href="http://struts.apache.org/"><u><span style="color: #0563c1">http://struts.apache.org/</span></u></a>] 上提供的某些库。</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000538000002CF9F9ED3C6.png" width="668" height="360" style="display:inline-block; margin:4px;width:17.674cm;height:9.513cm;" class="odt-zoomable" data-zoom-src="images/1000000000000538000002CF9F9ED3C6.png" /></td></tr></table>
+<p>如果已下载了适用于 NetBeans 的 Struts 2 插件，则已拥有 Struts 的主要库，但并非全部。接下来，我们将需要 Struts 2 网站上提供的某些库 [http://struts.apache.org/]。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000538000002CF9F9ED3C6.png" width="668" height="360" style="display:inline-block; margin:4px;width:17.674cm;height:9.513cm;" class="odt-zoomable" data-zoom-src="images/1000000000000538000002CF9F9ED3C6.png" /></td></tr></table>
 
-<p>请依次点击链接 [1] 和 [2]，下载 2.2.3.1 版本的 zip 文件。解压包后，Struts 所需的库文件位于该包的 [lib] 文件夹 [3] 中。由于文件数量众多，自然会产生疑问：哪些才是必不可少的？此时，Struts 插件将派上用场。</p>
+<p>我们依次点击链接 [1] 和 [2]，下载 2.2.3.1 版本的压缩包。 解压发行版后，Struts所需的库位于发行版中的 [lib] [3] 文件夹内。其中包含数十个库，因此需要确定哪些是必不可少的。此时，Struts 插件将提供帮助。</p>
 
 
 

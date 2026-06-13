@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -745,14 +747,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -799,14 +801,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -890,48 +892,47 @@
 
 
 
-<p><a id="refheading91674522158564"></a></p>
-<h1 id="12-09b">12. <span style="color: #365f91"><strong>示例 09B – 模型验证</strong></span></h1>
-<p><span style="color: #000000"> </span></p>
-<p><span style="color: #000000">以下应用程序是前一个应用程序的变体。此前，对于操作 </span><strong><span style="color: #000000">A</span></strong><span style="color: #000000">：</span></p>
+<p><span id="refheading91674522158564" name="refheading91674522158564" class="odt-bookmark-anchor"></span></p>
+<h1 id="12-09b">12. <span style="color: #365f91">示例 09B – 模型验证</span></h1>
+<p><span style="color: #000000">接下来的应用程序是前一个应用程序的变体。此前，对于操作 </span><strong><span style="color: #000000">A</span></strong><span style="color: #000000">：</span></p>
 <ul>
   <li>验证规则文件名为 <b>A-validation.xml</b>
   </li>
-  <li>验证错误消息文件命名为 <b>A.properties</b>
+  <li>验证错误消息文件名为 <b>A.properties</b>
   </li>
 </ul>
 
 <p>在此，对于模型 <strong>M</strong> 的操作 <strong>A</strong>：</p>
 <ul>
-  <li>验证规则文件命名为 <b>M-validation.xml</b>
+  <li>验证规则文件名为 <b>M-validation.xml</b>
   </li>
-  <li>验证错误消息文件命名为 <b>M.properties</b>
+  <li>验证错误消息文件名为 <b>M.properties</b>
   </li>
-  <li><b>A-validation.xml</b> 文件仍然存在，但其内容将验证规则重定向到了 <b>M-validation.xml</b> 文件。
+  <li>文件 <b>A-validation.xml</b> 仍然存在，但其内容会将验证规则重定向到文件 <b>M-validation.xml</b>。
   </li>
 </ul>
 
 <p>这些是我们对上一版本所做的唯一改动。</p>
 <p>NetBeans 项目如下：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001830000017319E91CC2.png" width="194" height="186" style="display:inline-block; margin:4px;width:5.121cm;height:4.909cm;" class="odt-zoomable" data-zoom-src="images/10000000000001830000017319E91CC2.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001830000017319E91CC2.png" width="194" height="186" style="display:inline-block; margin:4px;width:5.121cm;height:4.909cm;" class="odt-zoomable" data-zoom-src="images/10000000000001830000017319E91CC2.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，[FormInt] 操作及其验证文件
+  <li>在 [1] 中，将操作 [FormInt] 及其验证文件
   </li>
-  <li>在 [2] 中，其模型 [FormIntModel]、该模型的验证文件以及与该模型相关的消息。
+  <li>更改为 [2]，其模板 [FormIntModel]、该模板的验证文件以及与该模板相关的消息。
   </li>
 </ul>
 
 <p>其余部分与上一版本完全相同。</p>
-<p>[FormInt-validation.xml] 文件内容如下：</p>
+<p>文件 [FormInt-validation.xml] 如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!--</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!DOCTYPE validators PUBLIC &quot;-//OpenSymphony Group//XWork Validator 1.0.2//</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">EN&quot; &quot;http://www.opensymphony.com/xwork/xwork-validator-1.0.2.dtd&quot;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">--&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">validators</span> <span style="color:#808080">PUBLIC</span> <span style="color:#008080">&quot;-//OpenSymphony Group//XWork Validator 1.0.2//</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">EN&quot;</span> <span style="color:#3f7f5f">&quot;http://localhost:8084/exemple-09B/example/xwork-validator-1.0.2.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">EN&quot; &quot;http://localhost:8084/exemple-09B/example/xwork-validator-1.0.2.dtd&quot;&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">validators</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">field</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;model&quot;</span> <span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">field-validator</span> <span style="color:#7f007f">type</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;visitor&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -942,9 +943,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">validators</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>我们不会试图解释此文件的内容。我们将按其字面意思理解，同时牢记其目的：将验证规则委托给模型。你可能会好奇这有什么用。事实上，模型、其验证规则及其消息可能已经存在，并被不同的操作所使用。与其为不同的操作重复相同的验证规则和消息，不如将这些功能委托给模型。</p>
-<p>[FormIntModel-validation.xml] 文件与上一版本的 [FormInt-validation.xml] 文件完全相同。</p>
-<p>[FormIntModel.properties] 文件与上一版本的 [FormInt.properties] 文件完全相同。</p>
+<p>我们不会试图解释该文件的内容。我们将直接采用该文件，并牢记其功能：将验证规则转移到模型上。 有人可能会问这有什么用。实际上，模型、其验证规则和提示信息可能已预先存在，并被不同操作所使用。与其在不同操作中重复相同的验证规则和提示信息，不如将这些功能委托给模型。</p>
+<p>文件 [FormIntModel-validation.xml] 与上一版本的文件 [FormInt-validation.xml] 完全相同。</p>
+<p>文件 [FormIntModel.properties] 与上一版本的文件 [FormInt.properties] 完全相同。</p>
 <p>欢迎读者测试此新版本。</p>
 
 

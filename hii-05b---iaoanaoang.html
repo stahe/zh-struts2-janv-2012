@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/zh-struts2-janv-2012/hii-05b---aoanghuuhuuiaoan.html">
+        <link rel="canonical" href="https://stahe.github.io/zh-struts2-janv-2012/hii-05b---iaoanaoang.html">
       
       
         <link rel="prev" href="hii-05---huuiaoan.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>7. 示例 05B – 导航数据输入表单 - 通过示例了解 Struts 2</title>
+        <title>7. 示例 05B – 表单导航 - 通过示例了解 Struts 2</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              7. 示例 05B – 导航数据输入表单
+              7. 示例 05B – 表单导航
             
           </span>
         </div>
@@ -481,7 +483,7 @@
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -492,14 +494,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link md-nav__link--active">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -536,10 +538,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#72" class="md-nav__link">
+  <a href="#72-configuration" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7.2. 配置
+        7.2. Configuration
       
     </span>
   </a>
@@ -561,7 +563,7 @@
   <a href="#74-dosomethingjsp" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7.4. [DoSomething.jsp] 视图
+        7.4. 视图 [DoSomething.jsp]
       
     </span>
   </a>
@@ -659,14 +661,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -848,14 +850,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -902,14 +904,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -993,17 +995,17 @@
 
 
 
-<p><a id="refheading91614522158564"></a></p>
-<h1 id="7-05b">7. <span style="color: #365f91">示例 05B – 导航数据输入表单</span></h1>
-<p>我们正在研究一个包含多个按钮的表单，用于将输入的数据提交给某个操作。</p>
-<p><img src="images/100000000000017C000000F0553673BC.png" width="266" height="168" style="width:7.04cm;height:4.447cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017C000000F0553673BC.png" /></p>
-<p><a id="refheading91616522158564"></a></p>
+<p><span id="refheading91614522158564" name="refheading91614522158564" class="odt-bookmark-anchor"></span></p>
+<h1 id="7-05b">7. <span style="color: #365f91">示例 05B – 表单导航</span></h1>
+<p>我们研究一个包含多个按钮的表单，用于将输入的数据提交（submit）至某个操作。</p>
+<p><img src="images/100000000000017C000000F0553673BC.png" width="266" height="168" style="width:7.04cm;height:4.45cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017C000000F0553673BC.png" /></p>
+<p><span id="refheading91616522158564" name="refheading91616522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="71-netbeans">7.1. <span style="color: #4f81bd">NetBeans 项目</span></h2>
 <p>NetBeans 项目如下：</p>
-<p><img src="images/10000000000000E000000137EE5DE662.png" width="157" height="218" style="width:4.15cm;height:5.763cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E000000137EE5DE662.png" /></p>
+<p><img src="images/10000000000000E000000137EE5DE662.png" width="157" height="218" style="width:4.15cm;height:5.761cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E000000137EE5DE662.png" /></p>
 <p>该项目的组成部分如下：</p>
 <ul>
-  <li>[DoSomething.jsp]：应用程序的唯一视图，用于显示三个导航按钮和一个链接。
+  <li>[DoSomething.jsp]：应用程序的唯一视图，包含三个导航按钮和一个链接。
   </li>
   <li>[DoSomething.java] 和 [DoSomethingElse.java]：项目的两个操作
   </li>
@@ -1013,14 +1015,14 @@
   </li>
 </ul>
 
-<p><a id="refheading91618522158564"></a></p>
-<h2 id="72">7.2. <span style="color: #4f81bd">配置</span></h2>
-<p>以下 [struts.xml] 文件用于配置应用程序：</p>
+<p><span id="refheading91618522158564" name="refheading91618522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="72-configuration">7.2. <span style="color: #4f81bd">Configuration</span></h2>
+<p>以下文件 [struts.xml] 用于配置应用程序：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE</span> <span style="color:#008080">struts</span> <span style="color:#808080">PUBLIC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#3f7f5f">&quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">struts</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000"> </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">constant</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts.custom.i18n.resources&quot;</span> <span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;messages&quot;</span> <span style="color:#008080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000"> </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">package</span> <span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;actions&quot;</span> <span style="color:#7f007f">namespace</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/actions&quot;</span> <span style="color:#7f007f">extends</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;struts-default&quot;</span><span style="color:#008080">&gt;</span></span></span>
@@ -1035,15 +1037,15 @@
 </code></pre></div>
 
 <ul>
-  <li>动作 [/actions/DoSomething] 将实例化类 [actions.DoSomething]，并默认执行其 <i>execute</i> 方法。如果传递给 [DoSomething] 动作的参数指定了其他方法，则可以覆盖此默认行为。无论执行哪个方法，它都必须返回导航键<i>“success</i>”，因为仅定义了此键。随后将显示视图 [DoSomething.jsp]。
+  <li>[/actions/DoSomething] 操作将实例化 [actions.DoSomething] 类，并默认执行其 <i>execute</i> 方法。 如果传递给操作 [Something] 的参数指定了另一个方法，则可以取消此默认行为。无论执行哪个方法，它都必须返回导航键 success，因为只有该键已被定义。 随后将显示视图 [DoSomething.jsp]。
   </li>
-  <li>动作 [/actions/DoSomethingElse] 的配置与此完全相同。
+  <li>操作 [/actions/DoSomethingElse] 的配置与此相同。
   </li>
 </ul>
 
-<p><a id="refheading91620522158564"></a></p>
+<p><span id="refheading91620522158564" name="refheading91620522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="73">7.3. <span style="color: #4f81bd">消息文件</span></h2>
-<p>消息文件 [messages.properties] 如下所示：</p>
+<p>消息文件 [messages.properties] 内容如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">formulaire.titre1=</span><span style="color:#2a00ff">Actions</span><span style="color:#000000"> </span><span style="color:#2a00ff">et</span><span style="color:#000000"> </span><span style="color:#2a00ff">M\u00e9thodes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">formulaire.titre2=</span><span style="color:#2a00ff">Actions</span><span style="color:#000000"> </span><span style="color:#2a00ff">et</span><span style="color:#000000"> </span><span style="color:#2a00ff">M\u00e9thodes</span></span></span>
@@ -1053,10 +1055,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">formulaire.action3=</span><span style="color:#2a00ff">DoSomething.action3</span></span></span>
 </code></pre></div>
 
-<p><a id="refheading91622522158564"></a></p>
-<h2 id="74-dosomethingjsp">7.4. <span style="color: #4f81bd">[DoSomething.jsp] 视图</span></h2>
-<p>[DoSomething.jsp] 视图如下：</p>
-<p><img src="images/100000000000017C000000F0553673BC.png" width="266" height="168" style="width:7.04cm;height:4.447cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017C000000F0553673BC.png" /></p>
+<p><span id="refheading91622522158564" name="refheading91622522158564" class="odt-bookmark-anchor"></span></p>
+<h2 id="74-dosomethingjsp">7.4. <span style="color: #4f81bd">视图 [DoSomething.jsp]</span></h2>
+<p>视图 [DoSomething.jsp] 如下所示：</p>
+<p><img src="images/100000000000017C000000F0553673BC.png" width="266" height="168" style="width:7.04cm;height:4.45cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017C000000F0553673BC.png" /></p>
 <p>其代码如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span><span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1081,19 +1083,19 @@
 </code></pre></div>
 
 <ul>
-  <li>第 11 行：表单将提交至 [DoSomething] 操作。这并不一定意味着该操作会被触发，具体取决于用于 POST 请求的<i>提交</i>按钮。
+  <li>第 11 行：表单将提交至操作 [DoSomething]。这并不一定意味着该操作会被触发。这取决于用于 POST 的按钮 <i>submit</i>。
   </li>
-  <li>第 12 行：<i>提交</i>按钮既未指定操作，也未指定方法。由 &lt;form&gt; 标签指定的 [DoSomething] 操作将被实例化。执行的方法将是 [struts.xml] 文件中定义的 <i>execute</i> 方法。
+  <li>第12行：<i>按钮submit</i>既未指定操作，也未指定方法。此时将实例化由&lt;form&gt;标签指定的操作[DoSomething]。 执行的方法将是文件 [struts.xml] 中定义的方法，即方法 <i>execute</i>。
   </li>
-  <li>第 13 行：<i>提交</i>按钮指定了方法。由 &lt;form&gt; 标签指定的 [DoSomething] 动作将被实例化。执行的方法将是 <i>action1</i> 方法。
+  <li>第 13 行：按钮 <i>submit</i> 指定了一个方法。此时将实例化由 &lt;form&gt; 标签指定的操作 [DoSomething]。执行的方法将是 <i>action1</i>。
   </li>
-  <li>第 14 行：<i>提交</i>按钮指定了操作和方法。将实例化 [DoSomethingElse] 操作。执行的方法将是 <i>action2</i>。
+  <li>第 14 行：按钮 <i>submit</i> 指定了一个操作和一个方法。将实例化操作 [DoSomethingElse]。执行的方法将是 <i>action2</i>。
   </li>
-  <li>第 16–17 行：指向 [DoSomething] 操作及其 <i>action3</i> 方法的链接。[DoSomething] 操作将被实例化，并执行其 <i>action3</i> 方法。与<i>提交</i>按钮不同，点击该链接会触发 GET 请求而非 POST 请求。因此，不会提交任何参数。
+  <li>第16-17行：指向操作[DoSomething]和方法<i>action3的</i>链接。将实例化操作[DoSomething]，并执行其方法<i>action3</i>。 与按钮 <i>submit</i> 不同，点击该链接不会触发 POST，而是触发 GET。因此不会提交任何参数。
   </li>
 </ul>
 
-<p>当请求 URL [http://localhost:8084/exemple-05B/actions/DoSomething.action] 时，此代码生成的 HTML 代码如下：</p>
+<p>当请求 URL [http://localhost:8084/exemple-05B/actions/DoSomething.action] 时，该代码生成的 HTML 代码如下：</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1137,46 +1139,45 @@
 <a id="__codelineno-0-21" name="__codelineno-0-21"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>第 9 行：HTML 表单的 <i>form</i> 标签。<i>action</i> 属性指定了表单参数将被提交到的 URL。该 URL 即 [DoSomething] 动作的地址。
+  <li>第 9 行：HTML 表单中的 <i>form</i> 标签。<i>action</i> 属性指定了表单参数将提交到的 URL。该 URL 即为 [DoSomething] 操作的 URL。
   </li>
-  <li>第 11、13、15 行：按钮的 <i>name</i> 属性将作为<i>提交</i>按钮的目标操作进行提交。正是这一点使得 Struts 能够确定应实例化哪个操作以及执行哪个方法。
+  <li>第 11、13、15 行：按钮的 <i>name</i> 属性将提交至按钮 <i>submit</i> 的目标操作。正是通过这些属性，Struts 才能确定要实例化的操作以及要执行的方法。
   </li>
-  <li>第 13 行：<i>name=method:action1</i> 属性表示必须执行 <i>DoSomething.action1</i> 方法。
+  <li>第 13 行：<i>name=method:action1</i> 属性表示应执行 <i>DoSomething.action1</i> 方法。
   </li>
-  <li>第 15 行：<i>name=method:action1</i> 属性表示必须执行 <i>DoSomethingElse.action1</i> 方法。
+  <li>第 15 行：<i>name= action:DoSomethingElse!action2</i> 属性表示应执行方法 <i>DoSomethingElse.action2</i>。
   </li>
-  <li>第 11 行：<i>name=&quot;form.execute</i>&quot; 属性既未指定 action 也未指定方法。因此，将执行 <i>DoSomething.execute</i> 方法。
+  <li>第 11 行：<i>name= formulaire.execute</i> 属性既未指定 action，也未指定方法。因此将执行方法 <i>DoSomething.execute</i>。
   </li>
-  <li>第 19 行：该链接明确要求执行 <i>DoSomething.action3</i> 方法
+  <li>第 19 行：该链接明确要求执行方法 <i>DoSomething.action3</i>
   </li>
 </ul>
 
-<p><a id="refheading91624522158564"></a></p>
+<p><span id="refheading91624522158564" name="refheading91624522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="75">7.5. <span style="color: #4f81bd">操作</span></h2>
-<p>[DoSomething] 操作如下：</p>
-<p><span style="color: #3f7f5f"> </span></p>
+<p>操作 [DoSomething] 如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> actions;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.opensymphony.xwork2.ActionSupport;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> DoSomething </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> ActionSupport {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> DoSomething() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomething&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String execute() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomething.execute&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> SUCCESS;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String action1() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomething.action1&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> SUCCESS;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String action3() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomething.action3&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> SUCCESS;</span></span></span>
@@ -1185,31 +1186,31 @@
 </code></pre></div>
 
 <ul>
-  <li><i>execute</i>、<i>action1 </i>和 <i>action3</i> 方法会向 Web 服务器控制台输出信息，并返回<i>成功</i>导航键。
+  <li>方法 <i>execute</i>、<i>action1 </i>和 <i>action3</i> 会在 Web 服务器控制台输出信息，并返回导航键 <i>success</i>。
   </li>
-  <li>第 8 行：构造函数也会向 Web 服务器控制台输出信息
+  <li>第 8 行：构造函数也会在 Web 服务器控制台上输出
   </li>
 </ul>
 
-<p>通过各种控制台输出，您可以查看在请求过程中执行了哪些方法。</p>
-<p>[DoSomethingElse] 操作类似：</p>
+<p>控制台上的不同输出信息有助于识别在请求过程中执行了哪些方法。</p>
+<p>操作 [DoSomethingElse] 类似：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> actions;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.opensymphony.xwork2.ActionSupport;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> DoSomethingElse </span><span style="font-weight:bold;color:#7f0055">extends</span><span style="color:#000000"> ActionSupport {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> DoSomethingElse() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomethingElse&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#646464">@</span><span style="color:#000000">Override</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String execute() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomethingElse.execute&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> SUCCESS;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String action2() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;DoSomethingElse.action2&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> SUCCESS;</span></span></span>
@@ -1217,17 +1218,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><a id="refheading91626522158564"></a></p>
+<p><span id="refheading91626522158564" name="refheading91626522158564" class="odt-bookmark-anchor"></span></p>
 <h2 id="76">7.6. <span style="color: #4f81bd">测试</span></h2>
 <p>测试显示了以下结果（在 Web 服务器控制台上）：</p>
 <ul>
-  <li>当点击 [DoSomething.execute] 按钮时，[DoSomething] 操作会被实例化，并执行其 <i>execute</i> 方法。
+  <li>点击按钮 [DoSomething.execute] 时，会实例化操作 [DoSomething] 并执行其方法 <i>execute</i>。
   </li>
-  <li>点击 [DoSomething.action1] 按钮时，[DoSomething] 操作会被实例化，并执行其 <i>action1</i> 方法。
+  <li>点击按钮 [DoSomething.action1] 时，会实例化操作 [DoSomething] 并执行其方法 <i>action1</i>。
   </li>
-  <li>点击 [DoSomethingElse.action2] 按钮时，会实例化 [DoSomethingElse] 操作并执行其 <i>action2</i> 方法。
+  <li>点击按钮 [DoSomethingElse.action2] 时，将实例化操作 [DoSomethingElse] 并执行其方法 <i>action2</i>。
   </li>
-  <li>当点击 [DoSomething.action3] 链接时，将实例化 [DoSomething] 操作并执行其 <i>action3</i> 方法。
+  <li>点击链接 [DoSomething.action3] 时，将实例化操作 [DoSomething] 并执行其方法 <i>action3</i>。
   </li>
 </ul>
 

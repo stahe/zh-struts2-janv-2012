@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -507,7 +509,7 @@
   <a href="#54-page1jsp" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.4. [Page1.jsp] 视图
+        5.4. 视图 [Page1.jsp]
       
     </span>
   </a>
@@ -567,14 +569,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-05b---aoanghuuhuuiaoan.html" class="md-nav__link">
+      <a href="hii-05b---iaoanaoang.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 示例 05B – 导航数据输入表单
+    7. 示例 05B – 表单导航
   
 
     
@@ -648,14 +650,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-08---uieiaouanianeiaoian.html" class="md-nav__link">
+      <a href="hii-08---uieiaoianguaneiaoian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 示例 08 - 与列表关联的标签
+    10. 示例 08 - 与列表相关的标签
   
 
     
@@ -837,14 +839,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hii-15---struts-2--spring-iheng.html" class="md-nav__link">
+      <a href="hii-15---struts-2-u-spring-eiheng.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. 示例 15 – Struts 2 / Spring 集成
+    17. 示例 15 – Struts 2 与 Spring 的集成
   
 
     
@@ -891,14 +893,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nianiu---i1an.html" class="md-nav__link">
+      <a href="nianiu---anen-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. 案例研究 – 第1版
+    19. 案例研究 – 版本 1
   
 
     
@@ -982,14 +984,14 @@
 
 
 
-<p><a id="refheading100071454977699"></a></p>
+<p><span id="refheading100071454977699" name="refheading100071454977699" class="odt-bookmark-anchor"></span></p>
 <h1 id="5-04">5. <span style="color: #365f91">示例 04 – 国际化</span></h1>
-<p>本示例将重新探讨第一个示例中涉及的国际化内容。</p>
-<p><a id="refheading100091454977699"></a></p>
+<p>本示例回顾了第一个示例中探讨的国际化内容。</p>
+<p><span id="refheading100091454977699" name="refheading100091454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="51-netbeans">5.1. <span style="color: #4f81bd">NetBeans 项目</span></h2>
-<p><img src="images/10000000000000EA0000011845084917.png" width="164" height="196" style="width:4.33cm;height:5.181cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000EA0000011845084917.png" /></p>
-<p><img src="images/1000000000000186000000B9DB5D31CF.png" width="273" height="129" style="width:7.22cm;height:3.425cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000186000000B9DB5D31CF.png" /></p>
-<p>它包含：</p>
+<p><img src="images/10000000000000EA0000011845084917.png" width="164" height="196" style="width:4.33cm;height:5.189cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000EA0000011845084917.png" /></p>
+<p><img src="images/1000000000000186000000B9DB5D31CF.png" width="273" height="130" style="width:7.22cm;height:3.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000186000000B9DB5D31CF.png" /></p>
+<p>其中包含：</p>
 <ul>
   <li>一个视图 [Page1.jsp]
   </li>
@@ -999,19 +1001,19 @@
   </li>
 </ul>
 
-<p><a id="refheading100111454977699"></a></p>
+<p><span id="refheading100111454977699" name="refheading100111454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="52">5.2. <span style="color: #4f81bd">项目配置</span></h2>
-<p>[struts.xml] 文件内容如下：</p>
+<p>文件 [struts.xml] 内容如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; ?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!DOCTYPE struts PUBLIC</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &quot;-//Apache Software Foundation//DTD Struts Configuration 2.0//EN&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        &quot;http://struts.apache.org/dtds/struts-2.0.dtd&quot;&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;struts&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- internationalization --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 国际化 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;constant</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts.custom.i18n.resources</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">value</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">messages</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- default package --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 默认包 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;package</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">default</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">namespace</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">/</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">extends</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts-default</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;default-action-ref</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">index</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#800080">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;action</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">index</span><span style="color:#800080">&quot;&gt;</span></span></span>
@@ -1021,7 +1023,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#800080">&lt;/result&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;/action&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;/package&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- equity package --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- 操作包 --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#800080">&lt;package</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">actions</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">namespace</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">/actions</span><span style="color:#800080">&quot;</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">extends</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">struts-default</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800080">&lt;action</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">Action1</span><span style="color:#800080">&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#800080">&lt;result</span><span style="font-style:italic;color:#008080"> </span><span style="color:#808000">name</span><span style="color:#800080">=&quot;</span><span style="color:#0000ff">success</span><span style="color:#800080">&quot;&gt;</span><span style="color:#000000">/vues/Page1.jsp</span><span style="color:#800080">&lt;/result&gt;</span></span></span>
@@ -1031,13 +1033,13 @@
 </code></pre></div>
 
 <ul>
-  <li>第 8 行定义了一个 Struts 常量，用于指定国际化消息文件的名称，本例中为 <i>`messages</i>`。系统将在项目的 <i>ClassPath</i> 中搜索 `[messages_xx.properties]` 文件。因此，这些文件被放置在 [源代码包] [1] 的根目录下。
+  <li>第 8 行定义了一个 Struts 常量，该常量确定了国际化消息文件的名称，此处为 <i>messages</i>。 系统将在项目中的 <i>ClassPath</i> 目录下查找 [messages_xx.properties] 文件。因此，这些文件被放置在 [Source Packages] 和 [1] 的根目录下。
   </li>
-  <li>第 21–23 行：定义了一个没有关联类的操作 [Action1]。此时将使用默认的 Struts 类，其 <i>execute</i> 方法返回键值 <i>&quot;success&quot;</i>。 随后，视图 [/views/Page1.jsp] 将被返回给客户端。需要明确的是，这与直接调用视图 [/views/Page1.jsp] 并不相同。实际上，调用操作会触发拦截器的执行，而直接调用视图则不会。其中一个拦截器负责处理国际化。
+  <li>第21-23行：定义了一个没有关联类的[Action1]操作。此时将使用Struts的默认类，<i>其execute</i>方法<i>返回success</i>键。 随后，视图 [/vues/Page1.jsp] 将被返回给客户端。需要明确的是，这与直接调用视图 [/vues/Page1.jsp] 并不相同。 实际上，调用操作会触发拦截器的执行，而直接调用视图则不会。其中一个拦截器负责管理国际化。
   </li>
 </ul>
 
-<p><a id="refheading100131454977699"></a></p>
+<p><span id="refheading100131454977699" name="refheading100131454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="53">5.3. <span style="color: #4f81bd">消息文件</span></h2>
 <p><u><strong>messages.properties</strong></u></p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
@@ -1053,17 +1055,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">page.titre2=</span><span style="color:#2a00ff">English</span></span></span>
 </code></pre></div>
 
-<p>它们定义了三个键<em>：page.text</em>、<em>page.title1</em> 和 <em>page.title2</em>。如果页面语言为英语（<strong>en</strong>），则使用 [<strong>messages_en</strong>.properties] 文件。对于所有其他语言，则使用 [messages.properties] 文件。这是默认的消息文件。使用的语言为：</p>
+<p>它们定义了三个键：<em>page.texte</em>、<em>page.titre1</em>、<em>page.titre2</em>。如果页面语言为英语（<strong>en</strong>），则使用文件 [messages_en.properties]。 对于所有其他语言，将使用文件 [messages.properties]。这是默认的消息文件。使用的语言为：</p>
 <ul>
   <li>客户端浏览器在发送给服务器的首选项中指定的语言
   </li>
-  <li>客户端请求中通过 <i>request_locale=xx</i> 参数指定的语言。
+  <li>客户端通过 <i>request_locale=xx</i> 参数发出的请求中指定的语言。
   </li>
 </ul>
 
-<p><a id="refheading100151454977699"></a></p>
-<h2 id="54-page1jsp">5.4. <span style="color: #4f81bd">[Page1.jsp] 视图</span></h2>
-<p>该视图如下所示：</p>
+<p><span id="refheading100151454977699" name="refheading100151454977699" class="odt-bookmark-anchor"></span></p>
+<h2 id="54-page1jsp">5.4. <span style="color: #4f81bd">视图 [Page1.jsp]</span></h2>
+<p>视图如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span><span style="color:#3f7f7f">page</span> <span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;text/html&quot;</span> <span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@</span> <span style="color:#3f7f7f">taglib</span> <span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;s&quot;</span> <span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;/struts-tags&quot;</span> <span style="color:#bf5f3f">%&gt;</span></span></span>
@@ -1081,34 +1083,34 @@
 </code></pre></div>
 
 <ul>
-  <li>第 7 行：显示键 <i>page.title1</i> 对应的消息
+  <li>第 7 行：显示密钥消息 <i>page.titre1</i>
   </li>
-  <li>第 10 行：显示键为 <i>page.title2 </i>的消息
+  <li>第 10 行：显示键消息 <i>page.titre2</i>
   </li>
-  <li>第 11 行：显示键为 <i>page.text </i>的消息
+  <li>第 11 行：显示密钥消息 <i>page.texte</i>
   </li>
 </ul>
 
-<p><a id="refheading100171454977699"></a></p>
+<p><span id="refheading100171454977699" name="refheading100171454977699" class="odt-bookmark-anchor"></span></p>
 <h2 id="55">5.5. <span style="color: #4f81bd">测试</span></h2>
-<p>让我们运行该项目：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000052B00000140CE7B3713.png" width="662" height="160" style="display:inline-block; margin:4px;width:17.503cm;height:4.233cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B00000140CE7B3713.png" /></td></tr></table>
+<p>运行项目：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000052B00000140CE7B3713.png" width="662" height="160" style="display:inline-block; margin:4px;width:17.503cm;height:4.233cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B00000140CE7B3713.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，页面以法语显示。这是因为浏览器的首选语言设置为法语，因此使用了 [messages.properties] 文件。
+  <li>在 [1] 中，页面以法语显示。这是因为所使用的浏览器将法语设为首选语言，因此调用了文件 [messages.properties]。
   </li>
-  <li>在 [3] 中，页面以英语显示。这是因为 URL [2] 使用了 <i><b>request_locale=en</b></i> 参数，因此调用了 [<b>messages_en</b>.properties] 文件。
+  <li>在 [3] 中，页面以英语显示。这是因为 [2] 的 URL 使用了参数 <i><b>request_locale</b></i>=en，因此调用了文件 [messages_en.properties]。
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000051A000001B3528BAD60.png" width="653" height="218" style="display:inline-block; margin:4px;width:17.277cm;height:5.756cm;" class="odt-zoomable" data-zoom-src="images/100000000000051A000001B3528BAD60.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000051A000001B3528BAD60.png" width="653" height="218" style="display:inline-block; margin:4px;width:17.277cm;height:5.756cm;" class="odt-zoomable" data-zoom-src="images/100000000000051A000001B3528BAD60.png" /></td></tr></table>
 
-<p>在 [4] 中，请求的是德语 (de) 页面。由于没有 [messages_de.properties] 文件，因此使用默认文件 [messages.properties] [5]。</p>
-<p>在[6]中，将英语设置为浏览器的首选语言。</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000026200000120488B7024.png" width="305" height="144" style="display:inline-block; margin:4px;width:8.07cm;height:3.81cm;" class="odt-zoomable" data-zoom-src="images/100000000000026200000120488B7024.png" /></td></tr></table>
+<p>在 [4] 中，请求的是德语 (de) 页面。 由于不存在 [messages_de.properties] 文件，因此使用了默认文件 [messages.properties] [5]。</p>
+<p>在 [6] 中，将英语设为浏览器的首选语言。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000026200000120488B7024.png" width="305" height="144" style="display:inline-block; margin:4px;width:8.07cm;height:3.81cm;" class="odt-zoomable" data-zoom-src="images/100000000000026200000120488B7024.png" /></td></tr></table>
 
-<p>在[7]中，请求了[Action1]操作，但未带语言参数。该请求来自首选语言为英语（en）的浏览器。因此，使用[messages_en.properties]文件[8]。</p>
-<p>从现在起，所有项目都将使用一个通用的 [messages.properties] 文件来支持所有语言。这要求我们在编写视图时使用该文件中的键。若要将项目本地化为英语，只需创建用于英语消息的 [messages_en.properties] 文件即可。无需进行其他更改。</p>
+<p>在 [7] 中，调用 [Action1] 操作时未指定语言参数。 该请求来自首选语言为英语（en）的浏览器。因此，使用的是文件 [messages_en.properties] 而不是 [8]。</p>
+<p>从现在起，所有项目都将拥有一个唯一的 [messages.properties] 文件，该文件将适用于所有语言。这将要求我们编写使用该文件中键值的视图。将项目国际化为英语，只需创建包含英语消息的 [messages_en.properties] 文件即可。无需进行其他修改。</p>
 
 
 
